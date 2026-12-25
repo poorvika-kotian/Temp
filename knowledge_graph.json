@@ -1,0 +1,5755 @@
+{
+  "schema_version": "3.0",
+  "source_inventory": "linguistic_inventory.json",
+  "organising_principle": "LEXICAL_ENTRY -> MORPHOLOGICAL_FORM -> DIALECT_FORM -> STANDARD_FORM",
+  "policies": {
+    "morphology_optional": true,
+    "direct_lexical_mapping": "Dialect forms normalize directly when no supported decomposition exists.",
+    "identity": "Only explicitly shared lemma identifiers unify lexical entries.",
+    "phonology": "No phonological rules inferred from text mappings.",
+    "generalisation": "Observed mappings only; candidate generation requires a separate analyzer/generator."
+  },
+  "nodes": [
+    {
+      "id": "dialect:ತೋರ್ಸ",
+      "type": "DIALECT_FORM",
+      "label": "ತೋರ್ಸ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:2385e2aa88ce65fd8a1c",
+      "type": "LEXICAL_ENTRY",
+      "label": "ತೋರಿಸು",
+      "lemma": "ತೋರಿಸು"
+    },
+    {
+      "id": "dialect:ತೋರ್ಸಕತ್ತಿನಿ",
+      "type": "DIALECT_FORM",
+      "label": "ತೋರ್ಸಕತ್ತಿನಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "mform:f642f89b63292f750b80",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ತೋರ್ಸ + ಕತ್ತಿನಿ",
+      "lemma": "ತೋರಿಸು",
+      "dialect_segmentation": "ತೋರ್ಸ + ಕತ್ತಿನಿ",
+      "standard_segmentation": "ತೋರಿಸು + ತ್ತಿದ್ದೇನೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "tense": "present_progressive"
+      }
+    },
+    {
+      "id": "standard:ತೋರಿಸುತ್ತಿದ್ದೇನೆ",
+      "type": "STANDARD_FORM",
+      "label": "ತೋರಿಸುತ್ತಿದ್ದೇನೆ",
+      "lemma": "ತೋರಿಸು"
+    },
+    {
+      "id": "feature:part_of_speech:verb",
+      "type": "MORPHOLOGICAL_FEATURE",
+      "label": "verb",
+      "feature": "part_of_speech"
+    },
+    {
+      "id": "feature:tense:present_progressive",
+      "type": "MORPHOLOGICAL_FEATURE",
+      "label": "present_progressive",
+      "feature": "tense"
+    },
+    {
+      "id": "dialect:ಅದಕ್ಕ",
+      "type": "DIALECT_FORM",
+      "label": "ಅದಕ್ಕ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:0c15ec04598bc416ca92",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಅದಕ್ಕೆ",
+      "lemma": "ಅದಕ್ಕೆ"
+    },
+    {
+      "id": "dialect:ಜಟ್ಫಟ್",
+      "type": "DIALECT_FORM",
+      "label": "ಜಟ್ಫಟ್",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:3214286ce95b39ce9ddb",
+      "type": "LEXICAL_ENTRY",
+      "label": "ತಕ್ಷಣ",
+      "lemma": "ತಕ್ಷಣ"
+    },
+    {
+      "id": "dialect:ಮಾಡಕತ್ತಿನಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಮಾಡಕತ್ತಿನಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:21779bab3c18845c6286",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಮಾಡು",
+      "lemma": "ಮಾಡು"
+    },
+    {
+      "id": "mform:0fead6fbeb1c80c02023",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಮಾಡ್ + ಕತ್ತಿನಿ",
+      "lemma": "ಮಾಡು",
+      "dialect_segmentation": "ಮಾಡ್ + ಕತ್ತಿನಿ",
+      "standard_segmentation": "ಮಾಡು + ತ್ತಿದ್ದೇನೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "tense": "present_progressive"
+      }
+    },
+    {
+      "id": "standard:ಮಾಡುತ್ತಿದ್ದೇನೆ",
+      "type": "STANDARD_FORM",
+      "label": "ಮಾಡುತ್ತಿದ್ದೇನೆ",
+      "lemma": "ಮಾಡು"
+    },
+    {
+      "id": "dialect:ಟಮಾಟಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಟಮಾಟಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:bc96654d50e746b38f59",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಟೊಮೇಟೊ",
+      "lemma": "ಟೊಮೇಟೊ"
+    },
+    {
+      "id": "dialect:ಉಳ್ಳಗಡ್ಡಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಉಳ್ಳಗಡ್ಡಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:327139346a8917221019",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಈರುಳ್ಳಿ",
+      "lemma": "ಈರುಳ್ಳಿ"
+    },
+    {
+      "id": "dialect:ಕೋಯ್ದಿಟ್ಟುಕೊಳಬೇಕು",
+      "type": "DIALECT_FORM",
+      "label": "ಕೋಯ್ದಿಟ್ಟುಕೊಳಬೇಕು",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:46fbdefafa0810c33e6d",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಕತ್ತರಿಸಿಟ್ಟುಕೊಳ್ಳಬೇಕು",
+      "lemma": "ಕತ್ತರಿಸಿಟ್ಟುಕೊಳ್ಳಬೇಕು"
+    },
+    {
+      "id": "dialect:ಮಂಡಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಮಂಡಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:084ab8ef324696cb4cad",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಸ್ವಲ್ಪ",
+      "lemma": "ಸ್ವಲ್ಪ"
+    },
+    {
+      "id": "dialect:ಚಮಚಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಚಮಚಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:1b824530d7c80e9775c5",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಚಮಚ",
+      "lemma": "ಚಮಚ"
+    },
+    {
+      "id": "dialect:ಬರಬ್ಬರಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಬರಬ್ಬರಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:6d9b2866726c18907bba",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಸರಿಯಾಗಿ",
+      "lemma": "ಸರಿಯಾಗಿ"
+    },
+    {
+      "id": "dialect:ಮಿಜ್ಜಿಮಿಜ್ಜಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಮಿಜ್ಜಿಮಿಜ್ಜಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:d87280fb38ea375e8d5e",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಅಂಟಿಕೊಂಡ",
+      "lemma": "ಅಂಟಿಕೊಂಡ"
+    },
+    {
+      "id": "dialect:ಹತ್ತದಿಲ್ಲ",
+      "type": "DIALECT_FORM",
+      "label": "ಹತ್ತದಿಲ್ಲ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:f2e874f18e592eb2573e",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಅಂಟುವುದಿಲ್ಲ",
+      "lemma": "ಅಂಟುವುದಿಲ್ಲ"
+    },
+    {
+      "id": "dialect:ಎಣ್ಣೆಯಾಗ",
+      "type": "DIALECT_FORM",
+      "label": "ಎಣ್ಣೆಯಾಗ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:e5958fea7d8c46d9c8a7",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಎಣ್ಣೆಯಲ್ಲಿ",
+      "lemma": "ಎಣ್ಣೆಯಲ್ಲಿ"
+    },
+    {
+      "id": "dialect:ಕಡುಂ ಕುಡುಂ",
+      "type": "DIALECT_FORM",
+      "label": "ಕಡುಂ ಕುಡುಂ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:837f7c654180cc80b890",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಕರಕರವಾಗಿ",
+      "lemma": "ಕರಕರವಾಗಿ"
+    },
+    {
+      "id": "dialect:ಮಸ್ತ್",
+      "type": "DIALECT_FORM",
+      "label": "ಮಸ್ತ್",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:2b9cdce6f9d8da47c25f",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಅದ್ಭುತ",
+      "lemma": "ಅದ್ಭುತ"
+    },
+    {
+      "id": "dialect:ಚಟ್ಪಟ್",
+      "type": "DIALECT_FORM",
+      "label": "ಚಟ್ಪಟ್",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "dialect:ಭಲಾ",
+      "type": "DIALECT_FORM",
+      "label": "ಭಲಾ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:70915a6bf59b44c251a9",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಚೆನ್ನಾಗಿದೆ",
+      "lemma": "ಚೆನ್ನಾಗಿದೆ"
+    },
+    {
+      "id": "dialect:ಹಾಕೊಳ್ಳಕತ್ತಿನಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಹಾಕೊಳ್ಳಕತ್ತಿನಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:79a40a21d0cd28138f56",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಹಾಕಿಕೊಳ್ಳು",
+      "lemma": "ಹಾಕಿಕೊಳ್ಳು"
+    },
+    {
+      "id": "mform:fbf561980431330d71b8",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಹಾಕ್ + ಕೊಳ್ಳ + ಕತ್ತಿನಿ",
+      "lemma": "ಹಾಕಿಕೊಳ್ಳು",
+      "dialect_segmentation": "ಹಾಕ್ + ಕೊಳ್ಳ + ಕತ್ತಿನಿ",
+      "standard_segmentation": "ಹಾಕಿಕೊಳ್ಳು + ತ್ತಿದ್ದೇನೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "tense": "present_progressive"
+      }
+    },
+    {
+      "id": "standard:ಹಾಕಿಕೊಳ್ಳುತ್ತಿದ್ದೇನೆ",
+      "type": "STANDARD_FORM",
+      "label": "ಹಾಕಿಕೊಳ್ಳುತ್ತಿದ್ದೇನೆ",
+      "lemma": "ಹಾಕಿಕೊಳ್ಳು"
+    },
+    {
+      "id": "dialect:ಸೇಂಗ",
+      "type": "DIALECT_FORM",
+      "label": "ಸೇಂಗ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:c6de242b34bceadbf31e",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಶೇಂಗಾ",
+      "lemma": "ಶೇಂಗಾ"
+    },
+    {
+      "id": "dialect:ಬಿಡಿ ಬಿಡಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಬಿಡಿ ಬಿಡಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:011f4ebad58d85ee76a0",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಪ್ರತ್ಯೇಕವಾಗಿ",
+      "lemma": "ಪ್ರತ್ಯೇಕವಾಗಿ"
+    },
+    {
+      "id": "dialect:ಮೇಯಾಗ",
+      "type": "DIALECT_FORM",
+      "label": "ಮೇಯಾಗ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:72ea12d3b3b54be60e00",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಮೇಲೆ",
+      "lemma": "ಮೇಲೆ"
+    },
+    {
+      "id": "dialect:ಉದಿರಿಸಕತ್ತಿನಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಉದಿರಿಸಕತ್ತಿನಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:56eeaf8491af7b8d8cba",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಉದುರಿಸು",
+      "lemma": "ಉದುರಿಸು"
+    },
+    {
+      "id": "mform:7747e2e4585eaba2ac42",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಉದಿರಿಸ್ + ಕತ್ತಿನಿ",
+      "lemma": "ಉದುರಿಸು",
+      "dialect_segmentation": "ಉದಿರಿಸ್ + ಕತ್ತಿನಿ",
+      "standard_segmentation": "ಉದುರಿಸು + ತ್ತಿದ್ದೇನೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "tense": "present_progressive"
+      }
+    },
+    {
+      "id": "standard:ಉದುರಿಸುತ್ತಿದ್ದೇನೆ",
+      "type": "STANDARD_FORM",
+      "label": "ಉದುರಿಸುತ್ತಿದ್ದೇನೆ",
+      "lemma": "ಉದುರಿಸು"
+    },
+    {
+      "id": "dialect:ಸಾಬುದಾನ ಶೊಂಡಿಗೆ",
+      "type": "DIALECT_FORM",
+      "label": "ಸಾಬುದಾನ ಶೊಂಡಿಗೆ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:fa0315216a12bfa3dbeb",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಸಬ್ಬಕ್ಕಿ ಹಪ್ಪಳ",
+      "lemma": "ಸಬ್ಬಕ್ಕಿ ಹಪ್ಪಳ"
+    },
+    {
+      "id": "dialect:ಕುದ್ತಾ ಇದೆ",
+      "type": "DIALECT_FORM",
+      "label": "ಕುದ್ತಾ ಇದೆ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:5aad04dfa2236865551b",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಕುದಿಯುತ್ತಿದೆ",
+      "lemma": "ಕುದಿಯುತ್ತಿದೆ"
+    },
+    {
+      "id": "dialect:ಬಟಾಟೆ",
+      "type": "DIALECT_FORM",
+      "label": "ಬಟಾಟೆ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:b6c15bdead1c22e64d26",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಆಲೂಗಡ್ಡೆ",
+      "lemma": "ಆಲೂಗಡ್ಡೆ"
+    },
+    {
+      "id": "dialect:ಮೇಲಗಿನ",
+      "type": "DIALECT_FORM",
+      "label": "ಮೇಲಗಿನ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:3aef486149b03c152555",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಮೇಲಿನ",
+      "lemma": "ಮೇಲಿನ"
+    },
+    {
+      "id": "dialect:ಹೆಚಿದ",
+      "type": "DIALECT_FORM",
+      "label": "ಹೆಚಿದ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:c62875e3995bce4add96",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಕತ್ತರಿಸಿದ",
+      "lemma": "ಕತ್ತರಿಸಿದ"
+    },
+    {
+      "id": "dialect:ಭಾಂಡೆದಾಗ",
+      "type": "DIALECT_FORM",
+      "label": "ಭಾಂಡೆದಾಗ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:d377ba3b90fa872a96d5",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಪಾತ್ರೆಯಲ್ಲಿ",
+      "lemma": "ಪಾತ್ರೆಯಲ್ಲಿ"
+    },
+    {
+      "id": "dialect:ಚಂದ",
+      "type": "DIALECT_FORM",
+      "label": "ಚಂದ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "dialect:ಎಷ್ಟು ಚಲೋ",
+      "type": "DIALECT_FORM",
+      "label": "ಎಷ್ಟು ಚಲೋ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:233151e76e89b150b929",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಎಷ್ಟು ಚೆನ್ನಾಗಿದೆ",
+      "lemma": "ಎಷ್ಟು ಚೆನ್ನಾಗಿದೆ"
+    },
+    {
+      "id": "dialect:ಕನ್ಸಕತ್ತಾವ",
+      "type": "DIALECT_FORM",
+      "label": "ಕನ್ಸಕತ್ತಾವ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:ae08ad5f135f73b5c27c",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಕಾಣು",
+      "lemma": "ಕಾಣು"
+    },
+    {
+      "id": "mform:cfdb82b567422acb9342",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಕನ್ + ಸ + ಕತ್ತಾವ",
+      "lemma": "ಕಾಣು",
+      "dialect_segmentation": "ಕನ್ + ಸ + ಕತ್ತಾವ",
+      "standard_segmentation": "ಕಾಣು + ಇಸುತ್ತದೆ?",
+      "features": {
+        "part_of_speech": "verb",
+        "tense": "present"
+      }
+    },
+    {
+      "id": "standard:ಕಾಣಿಸುತ್ತದೆ",
+      "type": "STANDARD_FORM",
+      "label": "ಕಾಣಿಸುತ್ತದೆ",
+      "lemma": "ಕಾಣು"
+    },
+    {
+      "id": "feature:tense:present",
+      "type": "MORPHOLOGICAL_FEATURE",
+      "label": "present",
+      "feature": "tense"
+    },
+    {
+      "id": "dialect:ಹೀಂಗ",
+      "type": "DIALECT_FORM",
+      "label": "ಹೀಂಗ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:ff3941a4b5b3e5fdb66b",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಹೇಗೆ",
+      "lemma": "ಹೇಗೆ"
+    },
+    {
+      "id": "dialect:ಇಷ್ಟಾಗಕತ್ತೈತಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಇಷ್ಟಾಗಕತ್ತೈತಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:2b062d84977c0bac5cdb",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಆಗು",
+      "lemma": "ಆಗು"
+    },
+    {
+      "id": "mform:c2e1c9f4666905586c53",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಇಷ್ಟ + ಆಗ + ಕತ್ತೈತಿ",
+      "lemma": "ಆಗು",
+      "dialect_segmentation": "ಇಷ್ಟ + ಆಗ + ಕತ್ತೈತಿ",
+      "standard_segmentation": "ಇಷ್ಟ + ಆಗು + ತ್ತಿದೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "tense": "present_progressive"
+      }
+    },
+    {
+      "id": "standard:ಇಷ್ಟಾಗುತ್ತಿದೆ",
+      "type": "STANDARD_FORM",
+      "label": "ಇಷ್ಟಾಗುತ್ತಿದೆ",
+      "lemma": "ಆಗು"
+    },
+    {
+      "id": "dialect:ಎಲ್ಲದನ",
+      "type": "DIALECT_FORM",
+      "label": "ಎಲ್ಲದನ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:9e314625dc9868a92ad1",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಎಲ್ಲಿ ಇದ್ದಾನೆ",
+      "lemma": "ಎಲ್ಲಿ ಇದ್ದಾನೆ"
+    },
+    {
+      "id": "dialect:ಲಘು",
+      "type": "DIALECT_FORM",
+      "label": "ಲಘು",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:3ae8eb9c2b068c50bd42",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಬೇಗ",
+      "lemma": "ಬೇಗ"
+    },
+    {
+      "id": "dialect:ಹೊಂಟಿದ್ವಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಹೊಂಟಿದ್ವಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:88055835d992718494f9",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಹೊರಡು",
+      "lemma": "ಹೊರಡು"
+    },
+    {
+      "id": "mform:34da032b6095abd0c76f",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಹೊಂಟಿ + ದ್ವಿ",
+      "lemma": "ಹೊರಡು",
+      "dialect_segmentation": "ಹೊಂಟಿ + ದ್ವಿ",
+      "standard_segmentation": "ಹೊರಡು + ಇದ್ದ್ವಿ",
+      "features": {
+        "part_of_speech": "verb",
+        "tense": "past"
+      }
+    },
+    {
+      "id": "standard:ಹೊರಟಿದ್ದ್ವಿ",
+      "type": "STANDARD_FORM",
+      "label": "ಹೊರಟಿದ್ದ್ವಿ",
+      "lemma": "ಹೊರಡು"
+    },
+    {
+      "id": "feature:tense:past",
+      "type": "MORPHOLOGICAL_FEATURE",
+      "label": "past",
+      "feature": "tense"
+    },
+    {
+      "id": "dialect:ಚಲೋ",
+      "type": "DIALECT_FORM",
+      "label": "ಚಲೋ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:23d02c125a48304df222",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಚೆನ್ನಾಗಿ",
+      "lemma": "ಚೆನ್ನಾಗಿ"
+    },
+    {
+      "id": "dialect:ಅದ್ರಾಗ",
+      "type": "DIALECT_FORM",
+      "label": "ಅದ್ರಾಗ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:542d5332b18d6ccd5ecf",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಅದರಲ್ಲಿ",
+      "lemma": "ಅದರಲ್ಲಿ"
+    },
+    {
+      "id": "dialect:ತಾಸು",
+      "type": "DIALECT_FORM",
+      "label": "ತಾಸು",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:7bffe1d135c3bf8f11fb",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಗಂಟೆ",
+      "lemma": "ಗಂಟೆ"
+    },
+    {
+      "id": "dialect:ಕುಂದ್ರಕ್ಕೆ",
+      "type": "DIALECT_FORM",
+      "label": "ಕುಂದ್ರಕ್ಕೆ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:696b1a3dfe260bac1353",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಕುಳಿತುಕೊಳ್ಳಲು",
+      "lemma": "ಕುಳಿತುಕೊಳ್ಳಲು"
+    },
+    {
+      "id": "dialect:ಅದಾರ್ರಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಅದಾರ್ರಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:ef907d6afa85211859e9",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಇದ್ದಾರೆ",
+      "lemma": "ಇದ್ದಾರೆ"
+    },
+    {
+      "id": "dialect:ಗೊತ್ತೈತಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಗೊತ್ತೈತಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:955c70aaa1456b232a63",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಗೊತ್ತಿದೆ",
+      "lemma": "ಗೊತ್ತಿದೆ"
+    },
+    {
+      "id": "dialect:ಐತಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಐತಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:e5c58b9de61df938181f",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಇದೆ",
+      "lemma": "ಇದೆ"
+    },
+    {
+      "id": "dialect:ಮಂದಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಮಂದಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:b78dd606506a5a805805",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಜನರು",
+      "lemma": "ಜನರು"
+    },
+    {
+      "id": "dialect:ಮನೆಯಾಗ",
+      "type": "DIALECT_FORM",
+      "label": "ಮನೆಯಾಗ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:91b70fe2ec099b9cfedc",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಮನೆಯಲ್ಲಿ",
+      "lemma": "ಮನೆಯಲ್ಲಿ"
+    },
+    {
+      "id": "dialect:ಮಾಡಾಕತ್ತೀನಿರಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಮಾಡಾಕತ್ತೀನಿರಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "mform:4b63bcd648e03fdd4202",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಮಾಡ್ + ಆ + ಕತ್ತೀನಿರಿ",
+      "lemma": "ಮಾಡು",
+      "dialect_segmentation": "ಮಾಡ್ + ಆ + ಕತ್ತೀನಿರಿ",
+      "standard_segmentation": "ಮಾಡು + ತ್ತೇನೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "tense": "future"
+      }
+    },
+    {
+      "id": "standard:ಮಾಡುತ್ತೇನೆ",
+      "type": "STANDARD_FORM",
+      "label": "ಮಾಡುತ್ತೇನೆ",
+      "lemma": "ಮಾಡು"
+    },
+    {
+      "id": "feature:tense:future",
+      "type": "MORPHOLOGICAL_FEATURE",
+      "label": "future",
+      "feature": "tense"
+    },
+    {
+      "id": "dialect:ತಕ್ಕೋಬೇಕುರಿ",
+      "type": "DIALECT_FORM",
+      "label": "ತಕ್ಕೋಬೇಕುರಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:b6ce033df30b2a80f98d",
+      "type": "LEXICAL_ENTRY",
+      "label": "ತೆಗೆದುಕೊಳ್ಳಬೇಕು",
+      "lemma": "ತೆಗೆದುಕೊಳ್ಳಬೇಕು"
+    },
+    {
+      "id": "dialect:ಬಿಡಂಗಿಲ್ಲ",
+      "type": "DIALECT_FORM",
+      "label": "ಬಿಡಂಗಿಲ್ಲ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:cf702e70b2206e33aff5",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಬಿಡಲ್ಲ",
+      "lemma": "ಬಿಡಲ್ಲ"
+    },
+    {
+      "id": "dialect:ಜಳಕ",
+      "type": "DIALECT_FORM",
+      "label": "ಜಳಕ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:ec1fd950fc4cabac670f",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಸ್ನಾನ",
+      "lemma": "ಸ್ನಾನ"
+    },
+    {
+      "id": "dialect:ಬರ್ರಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಬರ್ರಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:462dc578d9cd93648740",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಬನ್ನಿ",
+      "lemma": "ಬನ್ನಿ"
+    },
+    {
+      "id": "dialect:ಬಿಡ್ಲೆ",
+      "type": "DIALECT_FORM",
+      "label": "ಬಿಡ್ಲೆ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:9a1c5965887d269e967a",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಬಿಡಿ",
+      "lemma": "ಬಿಡಿ"
+    },
+    {
+      "id": "dialect:ಅದರ್ಲೆ",
+      "type": "DIALECT_FORM",
+      "label": "ಅದರ್ಲೆ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "dialect:ಆಕಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಆಕಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:651d3deff86133fe3a27",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಅವಳು",
+      "lemma": "ಅವಳು"
+    },
+    {
+      "id": "dialect:ಬಿಡುವಲ್ಲ",
+      "type": "DIALECT_FORM",
+      "label": "ಬಿಡುವಲ್ಲ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:860adda2d7947a2344cc",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಬಿಡುವುದಿಲ್ಲ",
+      "lemma": "ಬಿಡುವುದಿಲ್ಲ"
+    },
+    {
+      "id": "dialect:ಇದ್ರೊಳಗ",
+      "type": "DIALECT_FORM",
+      "label": "ಇದ್ರೊಳಗ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:5c3fe9d6b877e66f2abc",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಇದರ ಒಳಗೆ",
+      "lemma": "ಇದರ ಒಳಗೆ"
+    },
+    {
+      "id": "dialect:ಏನ್ಲೆ",
+      "type": "DIALECT_FORM",
+      "label": "ಏನ್ಲೆ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:03de1295284f3164146b",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಏನು",
+      "lemma": "ಏನು"
+    },
+    {
+      "id": "dialect:ನನಗ",
+      "type": "DIALECT_FORM",
+      "label": "ನನಗ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:f128c06b72cb667f7b96",
+      "type": "LEXICAL_ENTRY",
+      "label": "ನನಗೆ",
+      "lemma": "ನನಗೆ"
+    },
+    {
+      "id": "dialect:ನಮ್ದ್ರಾಗ",
+      "type": "DIALECT_FORM",
+      "label": "ನಮ್ದ್ರಾಗ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:96b00f5e35bd9d6a9cb6",
+      "type": "LEXICAL_ENTRY",
+      "label": "ನಮ್ಮಲ್ಲಿ",
+      "lemma": "ನಮ್ಮಲ್ಲಿ"
+    },
+    {
+      "id": "dialect:ಅದರೊಳಗ",
+      "type": "DIALECT_FORM",
+      "label": "ಅದರೊಳಗ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:d0f546882d65b4a872d4",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಅದರ ಒಳಗೆ",
+      "lemma": "ಅದರ ಒಳಗೆ"
+    },
+    {
+      "id": "dialect:ಸಿಕ್ತಿತ್ರಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಸಿಕ್ತಿತ್ರಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:955ac400dc98fc4e0831",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಸಿಗುತ್ತದೆ",
+      "lemma": "ಸಿಗುತ್ತದೆ"
+    },
+    {
+      "id": "dialect:ಹಚ್ಚಿವಿರಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಹಚ್ಚಿವಿರಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:e6a8623d27409ac4b310",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಹಚ್ಚು",
+      "lemma": "ಹಚ್ಚು"
+    },
+    {
+      "id": "mform:aafa83c4c354fc41444b",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಹಚ್ + ಚಿ + ವಿರಿ",
+      "lemma": "ಹಚ್ಚು",
+      "dialect_segmentation": "ಹಚ್ + ಚಿ + ವಿರಿ",
+      "standard_segmentation": "ಹಚ್ಚು + ಇದ್ದೇವೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "tense": "past"
+      }
+    },
+    {
+      "id": "standard:ಹಚ್ಚಿದ್ದೇವೆ",
+      "type": "STANDARD_FORM",
+      "label": "ಹಚ್ಚಿದ್ದೇವೆ",
+      "lemma": "ಹಚ್ಚು"
+    },
+    {
+      "id": "dialect:ನೀರಾಗ್",
+      "type": "DIALECT_FORM",
+      "label": "ನೀರಾಗ್",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:b074d49f4e6214aea177",
+      "type": "LEXICAL_ENTRY",
+      "label": "ನೀರಿನಲ್ಲಿ",
+      "lemma": "ನೀರಿನಲ್ಲಿ"
+    },
+    {
+      "id": "dialect:ಬ್ಯಾಳೆ",
+      "type": "DIALECT_FORM",
+      "label": "ಬ್ಯಾಳೆ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:bc88fc57a29573c55c16",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಬೇಳೆ",
+      "lemma": "ಬೇಳೆ"
+    },
+    {
+      "id": "dialect:ಕುದಿಯೋಕೆ",
+      "type": "DIALECT_FORM",
+      "label": "ಕುದಿಯೋಕೆ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:dc08843c2a991a65153c",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಕುದಿಯುವುದಕ್ಕೆ",
+      "lemma": "ಕುದಿಯುವುದಕ್ಕೆ"
+    },
+    {
+      "id": "dialect:ತೊಳ್ಕೊಳ್ಳಾಕತ್ತೀನಿರಿ",
+      "type": "DIALECT_FORM",
+      "label": "ತೊಳ್ಕೊಳ್ಳಾಕತ್ತೀನಿರಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:1ed92df653868ac89bd0",
+      "type": "LEXICAL_ENTRY",
+      "label": "ತೊಳೆಯಿಕೊಳ್ಳು",
+      "lemma": "ತೊಳೆಯಿಕೊಳ್ಳು"
+    },
+    {
+      "id": "mform:f72283f8f41e6f65d8b7",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ತೊಳ್ + ಕೊಳ್ಳ + ಆ + ಕತ್ತೀನಿರಿ",
+      "lemma": "ತೊಳೆಯಿಕೊಳ್ಳು",
+      "dialect_segmentation": "ತೊಳ್ + ಕೊಳ್ಳ + ಆ + ಕತ್ತೀನಿರಿ",
+      "standard_segmentation": "ತೊಳೆದುಕೊಳ್ಳು + ತ್ತೇನೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "tense": "future"
+      }
+    },
+    {
+      "id": "standard:ತೊಳೆದುಕೊಳ್ಳುತ್ತೇನೆ",
+      "type": "STANDARD_FORM",
+      "label": "ತೊಳೆದುಕೊಳ್ಳುತ್ತೇನೆ",
+      "lemma": "ತೊಳೆಯಿಕೊಳ್ಳು"
+    },
+    {
+      "id": "dialect:ಬರಂಗಿಲ್ಲ",
+      "type": "DIALECT_FORM",
+      "label": "ಬರಂಗಿಲ್ಲ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:10af419aa839d899331c",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಬರುವುದಿಲ್ಲ",
+      "lemma": "ಬರುವುದಿಲ್ಲ"
+    },
+    {
+      "id": "dialect:ಕುದ್ದಾವ್ರಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಕುದ್ದಾವ್ರಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:329ba4ff18f1be383b7c",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಕುದ್ದಿದೆ",
+      "lemma": "ಕುದ್ದಿದೆ"
+    },
+    {
+      "id": "dialect:ಆಗಿತ್ರಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಆಗಿತ್ರಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:d9e34d61d719dbe9ea5f",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಆಗಿದೆ",
+      "lemma": "ಆಗಿದೆ"
+    },
+    {
+      "id": "dialect:ತಯಾರ್ರಿ",
+      "type": "DIALECT_FORM",
+      "label": "ತಯಾರ್ರಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:177ce7f6c45e087b093e",
+      "type": "LEXICAL_ENTRY",
+      "label": "ತಯಾರಾಗುತ್ತದೆ",
+      "lemma": "ತಯಾರಾಗುತ್ತದೆ"
+    },
+    {
+      "id": "lex:65eedd71af1fc8e84ccd",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಟೊಮಾಟೊ",
+      "lemma": "ಟೊಮಾಟೊ"
+    },
+    {
+      "id": "dialect:ಮ್ಯಾಗ",
+      "type": "DIALECT_FORM",
+      "label": "ಮ್ಯಾಗ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "dialect:ಚಲೋ ತಂಗ",
+      "type": "DIALECT_FORM",
+      "label": "ಚಲೋ ತಂಗ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:c5b9df136d952737ccc0",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಚೆನ್ನಾಗಿ ಆಗುವವರೆಗೆ",
+      "lemma": "ಚೆನ್ನಾಗಿ ಆಗುವವರೆಗೆ"
+    },
+    {
+      "id": "dialect:ಹಾಕ್ತೀನ್ರಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಹಾಕ್ತೀನ್ರಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:2066eea7a3b497c0d054",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಹಾಕು",
+      "lemma": "ಹಾಕು"
+    },
+    {
+      "id": "mform:ebf68a415f23492f953f",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಹಾಕ್ + ತೀನ್ರಿ",
+      "lemma": "ಹಾಕು",
+      "dialect_segmentation": "ಹಾಕ್ + ತೀನ್ರಿ",
+      "standard_segmentation": "ಹಾಕು + ತ್ತೇನೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "tense": "future"
+      }
+    },
+    {
+      "id": "standard:ಹಾಕುತ್ತೇನೆ",
+      "type": "STANDARD_FORM",
+      "label": "ಹಾಕುತ್ತೇನೆ",
+      "lemma": "ಹಾಕು"
+    },
+    {
+      "id": "dialect:ತಿಳ್ಕೊಂಡಿನಿ",
+      "type": "DIALECT_FORM",
+      "label": "ತಿಳ್ಕೊಂಡಿನಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:56b4e9a6743000a346aa",
+      "type": "LEXICAL_ENTRY",
+      "label": "ತಿಳಿದುಕೊಂಡಿದ್ದೀಯಾ ನೀನು",
+      "lemma": "ತಿಳಿದುಕೊಂಡಿದ್ದೀಯಾ ನೀನು"
+    },
+    {
+      "id": "dialect:ಹೇಳ್ಯಾರಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಹೇಳ್ಯಾರಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:1c780c04b173a4c1b757",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಹೇಳು",
+      "lemma": "ಹೇಳು"
+    },
+    {
+      "id": "mform:4aa14622e40f3865c796",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಹೇಳ್ + ಯಾರಿ",
+      "lemma": "ಹೇಳು",
+      "dialect_segmentation": "ಹೇಳ್ + ಯಾರಿ",
+      "standard_segmentation": "ಹೇಳು + ಇದ್ದಾರೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "tense": "past"
+      }
+    },
+    {
+      "id": "standard:ಹೇಳಿದ್ದಾರೆ",
+      "type": "STANDARD_FORM",
+      "label": "ಹೇಳಿದ್ದಾರೆ",
+      "lemma": "ಹೇಳು"
+    },
+    {
+      "id": "dialect:ಹೌದನ",
+      "type": "DIALECT_FORM",
+      "label": "ಹೌದನ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:25c1edf1bfa544c33868",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಹೌದ",
+      "lemma": "ಹೌದ"
+    },
+    {
+      "id": "dialect:ನೀರಾಗ",
+      "type": "DIALECT_FORM",
+      "label": "ನೀರಾಗ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "dialect:ಬರ್ತೈತಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಬರ್ತೈತಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:e9dd0fbcefb152943ca5",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಬರು",
+      "lemma": "ಬರು"
+    },
+    {
+      "id": "mform:df80ee92e42fe26eee30",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಬರ್ + ತೈತಿ",
+      "lemma": "ಬರು",
+      "dialect_segmentation": "ಬರ್ + ತೈತಿ",
+      "standard_segmentation": "ಬರು + ತ್ತದೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "tense": "present"
+      }
+    },
+    {
+      "id": "standard:ಬರುತ್ತದೆ",
+      "type": "STANDARD_FORM",
+      "label": "ಬರುತ್ತದೆ",
+      "lemma": "ಬರು"
+    },
+    {
+      "id": "dialect:ಅರ್ಧಿದ್ದು",
+      "type": "DIALECT_FORM",
+      "label": "ಅರ್ಧಿದ್ದು",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:655dc7c474569a866390",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಹುರಿದಿದ್ದು",
+      "lemma": "ಹುರಿದಿದ್ದು"
+    },
+    {
+      "id": "dialect:ಒಲಿ ಮ್ಯಾಗ",
+      "type": "DIALECT_FORM",
+      "label": "ಒಲಿ ಮ್ಯಾಗ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:3fac007cbd42cabd6175",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಒಲೆಯ ಮೇಲೆ",
+      "lemma": "ಒಲೆಯ ಮೇಲೆ"
+    },
+    {
+      "id": "dialect:ಬಟಾಟಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಬಟಾಟಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "dialect:ಉಣ್ರಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಉಣ್ರಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:81a63f4d65c6ed175aa4",
+      "type": "LEXICAL_ENTRY",
+      "label": "ತಿನ್ನಿರಿ",
+      "lemma": "ತಿನ್ನಿರಿ"
+    },
+    {
+      "id": "dialect:ಬ್ಯಾಸ್ಗೆ",
+      "type": "DIALECT_FORM",
+      "label": "ಬ್ಯಾಸ್ಗೆ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:19dd9a8eba2de9ad9464",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಬೇಸಿಗೆ",
+      "lemma": "ಬೇಸಿಗೆ"
+    },
+    {
+      "id": "dialect:ಆರಕ್ಕೆ",
+      "type": "DIALECT_FORM",
+      "label": "ಆರಕ್ಕೆ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:909c0da260e0c839dc5d",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಆರಲು",
+      "lemma": "ಆರಲು"
+    },
+    {
+      "id": "dialect:ಕಾಯ್ತಂದ್ರ",
+      "type": "DIALECT_FORM",
+      "label": "ಕಾಯ್ತಂದ್ರ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:a3583cfdc88345669dcc",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಕಾಯಿ",
+      "lemma": "ಕಾಯಿ"
+    },
+    {
+      "id": "mform:cc0992f03ce31ca1daa6",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಕಾಯ್ + ತ್ + ಅಂದ್ರ",
+      "lemma": "ಕಾಯಿ",
+      "dialect_segmentation": "ಕಾಯ್ + ತ್ + ಅಂದ್ರ",
+      "standard_segmentation": "ಕಾಯಿ + ಇಸಿದರೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "tense": "conditional"
+      }
+    },
+    {
+      "id": "standard:ಕಾಯಿಸಿದರೆ",
+      "type": "STANDARD_FORM",
+      "label": "ಕಾಯಿಸಿದರೆ",
+      "lemma": "ಕಾಯಿ"
+    },
+    {
+      "id": "feature:tense:conditional",
+      "type": "MORPHOLOGICAL_FEATURE",
+      "label": "conditional",
+      "feature": "tense"
+    },
+    {
+      "id": "dialect:ದೇವತಾಗ",
+      "type": "DIALECT_FORM",
+      "label": "ದೇವತಾಗ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:1bdee178fe3c8e452b6a",
+      "type": "LEXICAL_ENTRY",
+      "label": "ದೇವತೆಗೆ",
+      "lemma": "ದೇವತೆಗೆ"
+    },
+    {
+      "id": "dialect:ಬಾಂಡ್ಲಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಬಾಂಡ್ಲಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:1713178df7c51160cfa8",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಪಾತ್ರೆ",
+      "lemma": "ಪಾತ್ರೆ"
+    },
+    {
+      "id": "dialect:ತುಕ್ಕಡಿ",
+      "type": "DIALECT_FORM",
+      "label": "ತುಕ್ಕಡಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:3b24b10d24163f29804c",
+      "type": "LEXICAL_ENTRY",
+      "label": "ತುಂಡು",
+      "lemma": "ತುಂಡು"
+    },
+    {
+      "id": "dialect:ಕೊಡ್ತಿತ್ರಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಕೊಡ್ತಿತ್ರಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:9cf7bfec05d6561c070f",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಕೊಡುತ್ತದೆ",
+      "lemma": "ಕೊಡುತ್ತದೆ"
+    },
+    {
+      "id": "dialect:ಮಾವಿನ ಹಣ್ಣಿನ ಗೊಬ್ಬ",
+      "type": "DIALECT_FORM",
+      "label": "ಮಾವಿನ ಹಣ್ಣಿನ ಗೊಬ್ಬ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:20ceab643f3166849be6",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಮಾವಿನ ಹಣ್ಣಿನ ಬೀಜ",
+      "lemma": "ಮಾವಿನ ಹಣ್ಣಿನ ಬೀಜ"
+    },
+    {
+      "id": "dialect:ಗಂಟಲ್ದಾಗೆ ಕೆರ್ಸಂಗಿಲ್ಲ",
+      "type": "DIALECT_FORM",
+      "label": "ಗಂಟಲ್ದಾಗೆ ಕೆರ್ಸಂಗಿಲ್ಲ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:7080c148157e26366bd1",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಗಂಟಲಲ್ಲಿ ಕೆರೆತವಾಗುತ್ತಿಲ್ಲ",
+      "lemma": "ಗಂಟಲಲ್ಲಿ ಕೆರೆತವಾಗುತ್ತಿಲ್ಲ"
+    },
+    {
+      "id": "dialect:ಹಡಪಾಡಿಲ್ಲದೆ",
+      "type": "DIALECT_FORM",
+      "label": "ಹಡಪಾಡಿಲ್ಲದೆ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:26d14f9ab0c002f4f24d",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಆತುರವಿಲ್ಲದೆ",
+      "lemma": "ಆತುರವಿಲ್ಲದೆ"
+    },
+    {
+      "id": "dialect:ಕುಡಿಯಕೆ ಇಡ್ತಿನಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಕುಡಿಯಕೆ ಇಡ್ತಿನಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:55de35c8973395af9f50",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಕುಡಿಯಲು ಇಟ್ಟಿದ್ದೇನೆ",
+      "lemma": "ಕುಡಿಯಲು ಇಟ್ಟಿದ್ದೇನೆ"
+    },
+    {
+      "id": "dialect:ಮ್ಯಾಗಿನ",
+      "type": "DIALECT_FORM",
+      "label": "ಮ್ಯಾಗಿನ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:aa5a6be257008dc318e6",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಮೇಲಗಿನ",
+      "lemma": "ಮೇಲಗಿನ"
+    },
+    {
+      "id": "dialect:ಯತ್ತುಹಾಕೊಂತಿನಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಯತ್ತುಹಾಕೊಂತಿನಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:bb71aca139e80df60a49",
+      "type": "LEXICAL_ENTRY",
+      "label": "ತೆಗೆದುಕೊಳ್ಳುತ್ತೇನೆ",
+      "lemma": "ತೆಗೆದುಕೊಳ್ಳುತ್ತೇನೆ"
+    },
+    {
+      "id": "dialect:ದಾಲ್ಚೀನಿ",
+      "type": "DIALECT_FORM",
+      "label": "ದಾಲ್ಚೀನಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:c4a3bca2380472c46942",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಚಕ್ಕೆ",
+      "lemma": "ಚಕ್ಕೆ"
+    },
+    {
+      "id": "dialect:ಅಲ್ಲ",
+      "type": "DIALECT_FORM",
+      "label": "ಅಲ್ಲ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:3160be1130a71162ec98",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಶುಂಠಿ",
+      "lemma": "ಶುಂಠಿ"
+    },
+    {
+      "id": "dialect:ಸಣ್ಣಗೆ ಹರುದಿಟ್ಟುಕೊಂತಿನಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಸಣ್ಣಗೆ ಹರುದಿಟ್ಟುಕೊಂತಿನಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:ba72ca3374af27737b49",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಸಣ್ಣಗೆ ಹರಡಿಟ್ಟುಕೊಳ್ಳುತ್ತೇನೆ",
+      "lemma": "ಸಣ್ಣಗೆ ಹರಡಿಟ್ಟುಕೊಳ್ಳುತ್ತೇನೆ"
+    },
+    {
+      "id": "dialect:ಯಾದ್ಲಬಾದ್ಲ",
+      "type": "DIALECT_FORM",
+      "label": "ಯಾದ್ಲಬಾದ್ಲ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:1294ebffd4b1d2fd6596",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಅದಲು-ಬದಲು",
+      "lemma": "ಅದಲು-ಬದಲು"
+    },
+    {
+      "id": "dialect:ಗಡಿಗ್ಯಾಗ ಹಾಕಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಗಡಿಗ್ಯಾಗ ಹಾಕಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:b6134562c4513b297ac5",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಪಾತ್ರೆಯಲ್ಲಿ ಹಾಕಿ",
+      "lemma": "ಪಾತ್ರೆಯಲ್ಲಿ ಹಾಕಿ"
+    },
+    {
+      "id": "dialect:ಮಗ್ಗುಸ್ಕೊಂತಿನಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಮಗ್ಗುಸ್ಕೊಂತಿನಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:0935d0278394a965eb93",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಕುದಿಯಲು ಬಿಡುತ್ತೇನೆ",
+      "lemma": "ಕುದಿಯಲು ಬಿಡುತ್ತೇನೆ"
+    },
+    {
+      "id": "dialect:ಜಜ್ಜುಕೊಂತಿನಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಜಜ್ಜುಕೊಂತಿನಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:bacfd75e87aa04308c4f",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಕುಟ್ಟಿಕೊಳ್ಳುತ್ತೇನೆ",
+      "lemma": "ಕುಟ್ಟಿಕೊಳ್ಳುತ್ತೇನೆ"
+    },
+    {
+      "id": "dialect:ಖಳ ಖಳ ಖುದಿತೈತೆ ರೀ",
+      "type": "DIALECT_FORM",
+      "label": "ಖಳ ಖಳ ಖುದಿತೈತೆ ರೀ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:d4118ef693e434ba593a",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಚೆನ್ನಾಗಿ ಕುದಿಯುತ್ತಿದೆ",
+      "lemma": "ಚೆನ್ನಾಗಿ ಕುದಿಯುತ್ತಿದೆ"
+    },
+    {
+      "id": "dialect:ಚಟಾ ಪಟಾ",
+      "type": "DIALECT_FORM",
+      "label": "ಚಟಾ ಪಟಾ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:b471b066c0d3d61f1f8a",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಶೀಘ್ರವಾಗಿ",
+      "lemma": "ಶೀಘ್ರವಾಗಿ"
+    },
+    {
+      "id": "dialect:ಭಾರಿ ಆಗೈತಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಭಾರಿ ಆಗೈತಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:7a454c6a10806f539c2c",
+      "type": "LEXICAL_ENTRY",
+      "label": "ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ",
+      "lemma": "ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ"
+    },
+    {
+      "id": "dialect:ಗಡಿಗೆ",
+      "type": "DIALECT_FORM",
+      "label": "ಗಡಿಗೆ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:c5386a142d46714282f0",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಮಣ್ಣಿನ ಪಾತ್ರೆ",
+      "lemma": "ಮಣ್ಣಿನ ಪಾತ್ರೆ"
+    },
+    {
+      "id": "dialect:ಖಾಸು ಬರ್ತತೆ ಮೈಯಾಗ",
+      "type": "DIALECT_FORM",
+      "label": "ಖಾಸು ಬರ್ತತೆ ಮೈಯಾಗ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:4e57f495ae9b8ec38f23",
+      "type": "LEXICAL_ENTRY",
+      "label": "ದೇಹದಲ್ಲಿ ಕೆಮ್ಮು ಬರುತ್ತಿದೆ",
+      "lemma": "ದೇಹದಲ್ಲಿ ಕೆಮ್ಮು ಬರುತ್ತಿದೆ"
+    },
+    {
+      "id": "dialect:ಹವೆಜ್ ಪುಡಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಹವೆಜ್ ಪುಡಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:93b79d41462e92b56804",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಗರಂ ಮಸಾಲೆ ಪುಡಿ",
+      "lemma": "ಗರಂ ಮಸಾಲೆ ಪುಡಿ"
+    },
+    {
+      "id": "dialect:ಕಟ ಕಟ",
+      "type": "DIALECT_FORM",
+      "label": "ಕಟ ಕಟ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:8fa299915f4dd003b450",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಗರಿಗರಿಯಾಗಿ",
+      "lemma": "ಗರಿಗರಿಯಾಗಿ"
+    },
+    {
+      "id": "dialect:ತಡಾಗಿತ್ತು",
+      "type": "DIALECT_FORM",
+      "label": "ತಡಾಗಿತ್ತು",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:f642802a1812b8c995aa",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಸಿದ್ಧವಾಗಿತ್ತು",
+      "lemma": "ಸಿದ್ಧವಾಗಿತ್ತು"
+    },
+    {
+      "id": "dialect:ಅವ್ನ",
+      "type": "DIALECT_FORM",
+      "label": "ಅವ್ನ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:b8df928564a05235d355",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಅವನನ್ನು",
+      "lemma": "ಅವನನ್ನು"
+    },
+    {
+      "id": "dialect:ಅವ್ನು",
+      "type": "DIALECT_FORM",
+      "label": "ಅವ್ನು",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:4a753b7bc005409e304c",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಅವನು",
+      "lemma": "ಅವನು"
+    },
+    {
+      "id": "dialect:ಅವ್ರು",
+      "type": "DIALECT_FORM",
+      "label": "ಅವ್ರು",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:bdb38f666aa218942f5e",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಅವರು",
+      "lemma": "ಅವರು"
+    },
+    {
+      "id": "dialect:ಅವ್ರ",
+      "type": "DIALECT_FORM",
+      "label": "ಅವ್ರ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:939388762ee5ae29f52f",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಅವರನ್ನು",
+      "lemma": "ಅವರನ್ನು"
+    },
+    {
+      "id": "dialect:ಇವ್ನು",
+      "type": "DIALECT_FORM",
+      "label": "ಇವ್ನು",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:8b51c87115575785408d",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಇವನು",
+      "lemma": "ಇವನು"
+    },
+    {
+      "id": "dialect:ಇವ್ನ",
+      "type": "DIALECT_FORM",
+      "label": "ಇವ್ನ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:4838a6a2eca17ff4bb24",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಇವನನ್ನು",
+      "lemma": "ಇವನನ್ನು"
+    },
+    {
+      "id": "dialect:ಇವ್ರು",
+      "type": "DIALECT_FORM",
+      "label": "ಇವ್ರು",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:655461f507bae13488ca",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಇವರು",
+      "lemma": "ಇವರು"
+    },
+    {
+      "id": "dialect:ಇವ್ರ",
+      "type": "DIALECT_FORM",
+      "label": "ಇವ್ರ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:ada89e5404e4183162a1",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಇವರನ್ನು",
+      "lemma": "ಇವರನ್ನು"
+    },
+    {
+      "id": "dialect:ಯಾರ್ನ",
+      "type": "DIALECT_FORM",
+      "label": "ಯಾರ್ನ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:9ca7a318526c8983cc80",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಯಾರನ್ನು",
+      "lemma": "ಯಾರನ್ನು"
+    },
+    {
+      "id": "dialect:ಯಾರ್ದು",
+      "type": "DIALECT_FORM",
+      "label": "ಯಾರ್ದು",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:3b586db5bc4f49bfdcd9",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಯಾರದು",
+      "lemma": "ಯಾರದು"
+    },
+    {
+      "id": "dialect:ಯಾಕ",
+      "type": "DIALECT_FORM",
+      "label": "ಯಾಕ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:81d31c610f5cf474ca66",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಏಕೆ",
+      "lemma": "ಏಕೆ"
+    },
+    {
+      "id": "dialect:ಯಾಕಂದ್ರ",
+      "type": "DIALECT_FORM",
+      "label": "ಯಾಕಂದ್ರ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:531c1e5c97ba70a4b901",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಏಕೆಂದರೆ",
+      "lemma": "ಏಕೆಂದರೆ"
+    },
+    {
+      "id": "dialect:ಹ್ಯಾಂಗ",
+      "type": "DIALECT_FORM",
+      "label": "ಹ್ಯಾಂಗ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "dialect:ಹಿಂಗ",
+      "type": "DIALECT_FORM",
+      "label": "ಹಿಂಗ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:b0d512443794f9b0f34b",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಹೀಗೆ",
+      "lemma": "ಹೀಗೆ"
+    },
+    {
+      "id": "dialect:ಹಂಗ",
+      "type": "DIALECT_FORM",
+      "label": "ಹಂಗ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:8219b1c81dd172c3e7f7",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಹಾಗೆ",
+      "lemma": "ಹಾಗೆ"
+    },
+    {
+      "id": "dialect:ಹಂಗಂದ್ರ",
+      "type": "DIALECT_FORM",
+      "label": "ಹಂಗಂದ್ರ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:cf4b04c4e9cb1192e35b",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಹಾಗೆಂದರೆ",
+      "lemma": "ಹಾಗೆಂದರೆ"
+    },
+    {
+      "id": "dialect:ಎಲ್ಲಿಗ",
+      "type": "DIALECT_FORM",
+      "label": "ಎಲ್ಲಿಗ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:3a54f00d9b1e9515055c",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಎಲ್ಲಿಗೆ",
+      "lemma": "ಎಲ್ಲಿಗೆ"
+    },
+    {
+      "id": "dialect:ಅಲ್ಲಿಗ",
+      "type": "DIALECT_FORM",
+      "label": "ಅಲ್ಲಿಗ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:53c9627992874a6d5656",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಅಲ್ಲಿಗೆ",
+      "lemma": "ಅಲ್ಲಿಗೆ"
+    },
+    {
+      "id": "dialect:ಇಲ್ಲಿಗ",
+      "type": "DIALECT_FORM",
+      "label": "ಇಲ್ಲಿಗ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:10e7b22ab326aaba93e2",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಇಲ್ಲಿಗೆ",
+      "lemma": "ಇಲ್ಲಿಗೆ"
+    },
+    {
+      "id": "dialect:ಎಲ್ಲಿಂದ",
+      "type": "DIALECT_FORM",
+      "label": "ಎಲ್ಲಿಂದ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:6fde56b3760f45a9d3c6",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಎಲ್ಲಿಂದ",
+      "lemma": "ಎಲ್ಲಿಂದ"
+    },
+    {
+      "id": "dialect:ಅಲ್ಲಿಂದ",
+      "type": "DIALECT_FORM",
+      "label": "ಅಲ್ಲಿಂದ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:6fff4e5a5dbe05fe9937",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಅಲ್ಲಿಂದ",
+      "lemma": "ಅಲ್ಲಿಂದ"
+    },
+    {
+      "id": "dialect:ಇಲ್ಲಿಂದ",
+      "type": "DIALECT_FORM",
+      "label": "ಇಲ್ಲಿಂದ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:702e8c54ef046c553cfc",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಇಲ್ಲಿಂದ",
+      "lemma": "ಇಲ್ಲಿಂದ"
+    },
+    {
+      "id": "dialect:ಹೋಗ್ತೀನಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಹೋಗ್ತೀನಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:12017b256be4591c915b",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಹೋಗು",
+      "lemma": "ಹೋಗು"
+    },
+    {
+      "id": "mform:8d09505340ee1fb8a4c6",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಹೋಗ್ + ತೀನಿ",
+      "lemma": "ಹೋಗು",
+      "dialect_segmentation": "ಹೋಗ್ + ತೀನಿ",
+      "standard_segmentation": "ಹೋಗು + ತ್ತೇನೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "person": "first",
+        "number": "singular",
+        "tense": "future"
+      }
+    },
+    {
+      "id": "standard:ಹೋಗುತ್ತೇನೆ",
+      "type": "STANDARD_FORM",
+      "label": "ಹೋಗುತ್ತೇನೆ",
+      "lemma": "ಹೋಗು"
+    },
+    {
+      "id": "feature:person:first",
+      "type": "MORPHOLOGICAL_FEATURE",
+      "label": "first",
+      "feature": "person"
+    },
+    {
+      "id": "feature:number:singular",
+      "type": "MORPHOLOGICAL_FEATURE",
+      "label": "singular",
+      "feature": "number"
+    },
+    {
+      "id": "dialect:ಬರ್ತೀನಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಬರ್ತೀನಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "mform:4771fd52574739d4c131",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಬರ್ + ತೀನಿ",
+      "lemma": "ಬರು",
+      "dialect_segmentation": "ಬರ್ + ತೀನಿ",
+      "standard_segmentation": "ಬರು + ತ್ತೇನೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "person": "first",
+        "number": "singular",
+        "tense": "future"
+      }
+    },
+    {
+      "id": "standard:ಬರುತ್ತೇನೆ",
+      "type": "STANDARD_FORM",
+      "label": "ಬರುತ್ತೇನೆ",
+      "lemma": "ಬರು"
+    },
+    {
+      "id": "dialect:ಮಾಡ್ತೀನಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಮಾಡ್ತೀನಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "dialect:ಹೇಳ್ತೀನಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಹೇಳ್ತೀನಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "mform:4d8deac34367365feeb8",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಹೇಳ್ + ತೀನಿ",
+      "lemma": "ಹೇಳು",
+      "dialect_segmentation": "ಹೇಳ್ + ತೀನಿ",
+      "standard_segmentation": "ಹೇಳು + ತ್ತೇನೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "person": "first",
+        "number": "singular",
+        "tense": "future"
+      }
+    },
+    {
+      "id": "standard:ಹೇಳುತ್ತೇನೆ",
+      "type": "STANDARD_FORM",
+      "label": "ಹೇಳುತ್ತೇನೆ",
+      "lemma": "ಹೇಳು"
+    },
+    {
+      "id": "dialect:ನೋಡ್ತೀನಿ",
+      "type": "DIALECT_FORM",
+      "label": "ನೋಡ್ತೀನಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:393f5b9d365047c2d95f",
+      "type": "LEXICAL_ENTRY",
+      "label": "ನೋಡು",
+      "lemma": "ನೋಡು"
+    },
+    {
+      "id": "mform:f1ef8197c09f9c55f768",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ನೋಡ್ + ತೀನಿ",
+      "lemma": "ನೋಡು",
+      "dialect_segmentation": "ನೋಡ್ + ತೀನಿ",
+      "standard_segmentation": "ನೋಡು + ತ್ತೇನೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "person": "first",
+        "number": "singular",
+        "tense": "future"
+      }
+    },
+    {
+      "id": "standard:ನೋಡುತ್ತೇನೆ",
+      "type": "STANDARD_FORM",
+      "label": "ನೋಡುತ್ತೇನೆ",
+      "lemma": "ನೋಡು"
+    },
+    {
+      "id": "dialect:ಕೇಳ್ತೀನಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಕೇಳ್ತೀನಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:fefea3219306345fbcf6",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಕೇಳು",
+      "lemma": "ಕೇಳು"
+    },
+    {
+      "id": "mform:efd953fcb295457a1c92",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಕೇಳ್ + ತೀನಿ",
+      "lemma": "ಕೇಳು",
+      "dialect_segmentation": "ಕೇಳ್ + ತೀನಿ",
+      "standard_segmentation": "ಕೇಳು + ತ್ತೇನೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "person": "first",
+        "number": "singular",
+        "tense": "future"
+      }
+    },
+    {
+      "id": "standard:ಕೇಳುತ್ತೇನೆ",
+      "type": "STANDARD_FORM",
+      "label": "ಕೇಳುತ್ತೇನೆ",
+      "lemma": "ಕೇಳು"
+    },
+    {
+      "id": "dialect:ಕೊಡ್ತೀನಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಕೊಡ್ತೀನಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:5a0073108ec8ec183964",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಕೊಡು",
+      "lemma": "ಕೊಡು"
+    },
+    {
+      "id": "mform:2f498655cb4e8131510d",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಕೊಡ್ + ತೀನಿ",
+      "lemma": "ಕೊಡು",
+      "dialect_segmentation": "ಕೊಡ್ + ತೀನಿ",
+      "standard_segmentation": "ಕೊಡು + ತ್ತೇನೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "person": "first",
+        "number": "singular",
+        "tense": "future"
+      }
+    },
+    {
+      "id": "standard:ಕೊಡುತ್ತೇನೆ",
+      "type": "STANDARD_FORM",
+      "label": "ಕೊಡುತ್ತೇನೆ",
+      "lemma": "ಕೊಡು"
+    },
+    {
+      "id": "dialect:ಇಡ್ತೀನಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಇಡ್ತೀನಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:74806f13a3215b0539f6",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಇಡು",
+      "lemma": "ಇಡು"
+    },
+    {
+      "id": "mform:71c0ad2665fcf8ab042b",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಇಡ್ + ತೀನಿ",
+      "lemma": "ಇಡು",
+      "dialect_segmentation": "ಇಡ್ + ತೀನಿ",
+      "standard_segmentation": "ಇಡು + ತ್ತೇನೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "person": "first",
+        "number": "singular",
+        "tense": "future"
+      }
+    },
+    {
+      "id": "standard:ಇಡುತ್ತೇನೆ",
+      "type": "STANDARD_FORM",
+      "label": "ಇಡುತ್ತೇನೆ",
+      "lemma": "ಇಡು"
+    },
+    {
+      "id": "dialect:ತಿಂತೀನಿ",
+      "type": "DIALECT_FORM",
+      "label": "ತಿಂತೀನಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:5a24682cd3fe78f8dc8e",
+      "type": "LEXICAL_ENTRY",
+      "label": "ತಿನ್ನು",
+      "lemma": "ತಿನ್ನು"
+    },
+    {
+      "id": "mform:0fd76ddb8a890f1c122e",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ತಿನ್ + ತೀನಿ",
+      "lemma": "ತಿನ್ನು",
+      "dialect_segmentation": "ತಿನ್ + ತೀನಿ",
+      "standard_segmentation": "ತಿನ್ನು + ತ್ತೇನೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "person": "first",
+        "number": "singular",
+        "tense": "future"
+      }
+    },
+    {
+      "id": "standard:ತಿನ್ನುತ್ತೇನೆ",
+      "type": "STANDARD_FORM",
+      "label": "ತಿನ್ನುತ್ತೇನೆ",
+      "lemma": "ತಿನ್ನು"
+    },
+    {
+      "id": "dialect:ಕುಡಿತೀನಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಕುಡಿತೀನಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:1921a15b864d377023c0",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಕುಡಿ",
+      "lemma": "ಕುಡಿ"
+    },
+    {
+      "id": "mform:bd9b5307da8b70645355",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಕುಡಿ + ತೀನಿ",
+      "lemma": "ಕುಡಿ",
+      "dialect_segmentation": "ಕುಡಿ + ತೀನಿ",
+      "standard_segmentation": "ಕುಡಿ + ಯುತ್ತೇನೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "person": "first",
+        "number": "singular",
+        "tense": "future"
+      }
+    },
+    {
+      "id": "standard:ಕುಡಿಯುತ್ತೇನೆ",
+      "type": "STANDARD_FORM",
+      "label": "ಕುಡಿಯುತ್ತೇನೆ",
+      "lemma": "ಕುಡಿ"
+    },
+    {
+      "id": "dialect:ಜಾಸ್ತಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಜಾಸ್ತಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:c74ea75c260e0aa5f523",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಹೆಚ್ಚು",
+      "lemma": "ಹೆಚ್ಚು"
+    },
+    {
+      "id": "dialect:ಕಮ್ಮಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಕಮ್ಮಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "lex:faed7a2055f0057663fd",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಕಡಿಮೆ",
+      "lemma": "ಕಡಿಮೆ"
+    },
+    {
+      "id": "pattern:NK_VERB_FUTURE_1SG_TINI",
+      "type": "DIALECT_PATTERN",
+      "label": "NK_VERB_FUTURE_1SG_TINI",
+      "description": "Observed North Karnataka verb form pattern ending in -ತೀನಿ, mapped to standard future first-person singular realizations in the reviewed examples.",
+      "surface_ending": "ತೀನಿ",
+      "validation_status": "validated_by_speaker",
+      "scope_note": "Supported by the ten reviewed mappings in batch 01; do not assume it applies to every verb/form without further evidence."
+    }
+  ],
+  "edges": [
+    {
+      "source": "dialect:ತೋರ್ಸ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:2385e2aa88ce65fd8a1c",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "2",
+          "mapping_id": "word-001"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:2385e2aa88ce65fd8a1c",
+      "relation": "HAS_FORM",
+      "target": "mform:f642f89b63292f750b80",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "3",
+          "mapping_id": "word-002"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:f642f89b63292f750b80",
+      "relation": "REALISED_AS",
+      "target": "dialect:ತೋರ್ಸಕತ್ತಿನಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "3",
+          "mapping_id": "word-002"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:f642f89b63292f750b80",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ತೋರಿಸುತ್ತಿದ್ದೇನೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "3",
+          "mapping_id": "word-002"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:f642f89b63292f750b80",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "3",
+          "mapping_id": "word-002"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:f642f89b63292f750b80",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:present_progressive",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "3",
+          "mapping_id": "word-002"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಅದಕ್ಕ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:0c15ec04598bc416ca92",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "4",
+          "mapping_id": "word-003"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಜಟ್ಫಟ್",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:3214286ce95b39ce9ddb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "5",
+          "mapping_id": "word-004"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:21779bab3c18845c6286",
+      "relation": "HAS_FORM",
+      "target": "mform:0fead6fbeb1c80c02023",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "6",
+          "mapping_id": "word-005"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:0fead6fbeb1c80c02023",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಮಾಡಕತ್ತಿನಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "6",
+          "mapping_id": "word-005"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:0fead6fbeb1c80c02023",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಮಾಡುತ್ತಿದ್ದೇನೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "6",
+          "mapping_id": "word-005"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:0fead6fbeb1c80c02023",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "6",
+          "mapping_id": "word-005"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:0fead6fbeb1c80c02023",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:present_progressive",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "6",
+          "mapping_id": "word-005"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಟಮಾಟಿ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:bc96654d50e746b38f59",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "7",
+          "mapping_id": "word-006"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಉಳ್ಳಗಡ್ಡಿ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:327139346a8917221019",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "8",
+          "mapping_id": "word-007"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಕೋಯ್ದಿಟ್ಟುಕೊಳಬೇಕು",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:46fbdefafa0810c33e6d",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "9",
+          "mapping_id": "word-008"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಮಂಡಿ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:084ab8ef324696cb4cad",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "10",
+          "mapping_id": "word-009"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಚಮಚಿ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:1b824530d7c80e9775c5",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "11",
+          "mapping_id": "word-010"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಬರಬ್ಬರಿ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:6d9b2866726c18907bba",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "12",
+          "mapping_id": "word-011"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಮಿಜ್ಜಿಮಿಜ್ಜಿ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:d87280fb38ea375e8d5e",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "13",
+          "mapping_id": "word-012"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಹತ್ತದಿಲ್ಲ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:f2e874f18e592eb2573e",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "14",
+          "mapping_id": "word-013"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಎಣ್ಣೆಯಾಗ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:e5958fea7d8c46d9c8a7",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "15",
+          "mapping_id": "word-014"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಕಡುಂ ಕುಡುಂ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:837f7c654180cc80b890",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "16",
+          "mapping_id": "word-015"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಮಸ್ತ್",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:2b9cdce6f9d8da47c25f",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "17",
+          "mapping_id": "word-016"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಚಟ್ಪಟ್",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:3214286ce95b39ce9ddb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "18",
+          "mapping_id": "word-017"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಭಲಾ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:70915a6bf59b44c251a9",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "19",
+          "mapping_id": "word-018"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:79a40a21d0cd28138f56",
+      "relation": "HAS_FORM",
+      "target": "mform:fbf561980431330d71b8",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "20",
+          "mapping_id": "word-019"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:fbf561980431330d71b8",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಹಾಕೊಳ್ಳಕತ್ತಿನಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "20",
+          "mapping_id": "word-019"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:fbf561980431330d71b8",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಹಾಕಿಕೊಳ್ಳುತ್ತಿದ್ದೇನೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "20",
+          "mapping_id": "word-019"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:fbf561980431330d71b8",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "20",
+          "mapping_id": "word-019"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:fbf561980431330d71b8",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:present_progressive",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "20",
+          "mapping_id": "word-019"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಸೇಂಗ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:c6de242b34bceadbf31e",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "21",
+          "mapping_id": "word-020"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಬಿಡಿ ಬಿಡಿ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:011f4ebad58d85ee76a0",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "22",
+          "mapping_id": "word-021"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಎಣ್ಣೆಯಾಗ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:e5958fea7d8c46d9c8a7",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "23",
+          "mapping_id": "word-022"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಮೇಯಾಗ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:72ea12d3b3b54be60e00",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "24",
+          "mapping_id": "word-023"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:56eeaf8491af7b8d8cba",
+      "relation": "HAS_FORM",
+      "target": "mform:7747e2e4585eaba2ac42",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "25",
+          "mapping_id": "word-024"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:7747e2e4585eaba2ac42",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಉದಿರಿಸಕತ್ತಿನಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "25",
+          "mapping_id": "word-024"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:7747e2e4585eaba2ac42",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಉದುರಿಸುತ್ತಿದ್ದೇನೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "25",
+          "mapping_id": "word-024"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:7747e2e4585eaba2ac42",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "25",
+          "mapping_id": "word-024"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:7747e2e4585eaba2ac42",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:present_progressive",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "25",
+          "mapping_id": "word-024"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಸಾಬುದಾನ ಶೊಂಡಿಗೆ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:fa0315216a12bfa3dbeb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "26",
+          "mapping_id": "word-025"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಕುದ್ತಾ ಇದೆ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:5aad04dfa2236865551b",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "27",
+          "mapping_id": "word-026"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಬಟಾಟೆ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:b6c15bdead1c22e64d26",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "28",
+          "mapping_id": "word-027"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಮೇಲಗಿನ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:3aef486149b03c152555",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "29",
+          "mapping_id": "word-028"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಹೆಚಿದ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:c62875e3995bce4add96",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "30",
+          "mapping_id": "word-029"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಭಾಂಡೆದಾಗ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:d377ba3b90fa872a96d5",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "31",
+          "mapping_id": "word-030"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಚಂದ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:70915a6bf59b44c251a9",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "32",
+          "mapping_id": "word-031"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಎಷ್ಟು ಚಲೋ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:233151e76e89b150b929",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "33",
+          "mapping_id": "word-032"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:ae08ad5f135f73b5c27c",
+      "relation": "HAS_FORM",
+      "target": "mform:cfdb82b567422acb9342",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "34",
+          "mapping_id": "word-033"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:cfdb82b567422acb9342",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಕನ್ಸಕತ್ತಾವ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "34",
+          "mapping_id": "word-033"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:cfdb82b567422acb9342",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಕಾಣಿಸುತ್ತದೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "34",
+          "mapping_id": "word-033"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:cfdb82b567422acb9342",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "34",
+          "mapping_id": "word-033"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:cfdb82b567422acb9342",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:present",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "34",
+          "mapping_id": "word-033"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಹೀಂಗ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:ff3941a4b5b3e5fdb66b",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "35",
+          "mapping_id": "word-034"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:2b062d84977c0bac5cdb",
+      "relation": "HAS_FORM",
+      "target": "mform:c2e1c9f4666905586c53",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "36",
+          "mapping_id": "word-035"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:c2e1c9f4666905586c53",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಇಷ್ಟಾಗಕತ್ತೈತಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "36",
+          "mapping_id": "word-035"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:c2e1c9f4666905586c53",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಇಷ್ಟಾಗುತ್ತಿದೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "36",
+          "mapping_id": "word-035"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:c2e1c9f4666905586c53",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "36",
+          "mapping_id": "word-035"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:c2e1c9f4666905586c53",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:present_progressive",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "36",
+          "mapping_id": "word-035"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಎಲ್ಲದನ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:9e314625dc9868a92ad1",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "38",
+          "mapping_id": "word-036"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಲಘು",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:3ae8eb9c2b068c50bd42",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "39",
+          "mapping_id": "word-037"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:88055835d992718494f9",
+      "relation": "HAS_FORM",
+      "target": "mform:34da032b6095abd0c76f",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "40",
+          "mapping_id": "word-038"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:34da032b6095abd0c76f",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಹೊಂಟಿದ್ವಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "40",
+          "mapping_id": "word-038"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:34da032b6095abd0c76f",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಹೊರಟಿದ್ದ್ವಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "40",
+          "mapping_id": "word-038"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:34da032b6095abd0c76f",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "40",
+          "mapping_id": "word-038"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:34da032b6095abd0c76f",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:past",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "40",
+          "mapping_id": "word-038"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಚಲೋ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:23d02c125a48304df222",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "41",
+          "mapping_id": "word-039"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಅದ್ರಾಗ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:542d5332b18d6ccd5ecf",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "42",
+          "mapping_id": "word-040"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ತಾಸು",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:7bffe1d135c3bf8f11fb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "43",
+          "mapping_id": "word-041"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಕುಂದ್ರಕ್ಕೆ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:696b1a3dfe260bac1353",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "44",
+          "mapping_id": "word-042"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಅದಾರ್ರಿ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:ef907d6afa85211859e9",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "45",
+          "mapping_id": "word-043"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಗೊತ್ತೈತಿ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:955c70aaa1456b232a63",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "46",
+          "mapping_id": "word-044"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಐತಿ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:e5c58b9de61df938181f",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "47",
+          "mapping_id": "word-045"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಮಂದಿ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:b78dd606506a5a805805",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "48",
+          "mapping_id": "word-046"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಮನೆಯಾಗ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:91b70fe2ec099b9cfedc",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "49",
+          "mapping_id": "word-047"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:21779bab3c18845c6286",
+      "relation": "HAS_FORM",
+      "target": "mform:4b63bcd648e03fdd4202",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "50",
+          "mapping_id": "word-048"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:4b63bcd648e03fdd4202",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಮಾಡಾಕತ್ತೀನಿರಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "50",
+          "mapping_id": "word-048"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:4b63bcd648e03fdd4202",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಮಾಡುತ್ತೇನೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "50",
+          "mapping_id": "word-048"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:4b63bcd648e03fdd4202",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "50",
+          "mapping_id": "word-048"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:4b63bcd648e03fdd4202",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:future",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "50",
+          "mapping_id": "word-048"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ತಕ್ಕೋಬೇಕುರಿ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:b6ce033df30b2a80f98d",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "51",
+          "mapping_id": "word-049"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಬಿಡಂಗಿಲ್ಲ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:cf702e70b2206e33aff5",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "52",
+          "mapping_id": "word-050"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಜಳಕ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:ec1fd950fc4cabac670f",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "53",
+          "mapping_id": "word-051"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಬರ್ರಿ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:462dc578d9cd93648740",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "54",
+          "mapping_id": "word-052"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಬಿಡ್ಲೆ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:9a1c5965887d269e967a",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "55",
+          "mapping_id": "word-053"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಅದರ್ಲೆ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:ef907d6afa85211859e9",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "56",
+          "mapping_id": "word-054"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಮನೆಯಾಗ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:91b70fe2ec099b9cfedc",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "57",
+          "mapping_id": "word-055"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಆಕಿ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:651d3deff86133fe3a27",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "58",
+          "mapping_id": "word-056"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಬಿಡುವಲ್ಲ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:860adda2d7947a2344cc",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "59",
+          "mapping_id": "word-057"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಇದ್ರೊಳಗ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:5c3fe9d6b877e66f2abc",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "60",
+          "mapping_id": "word-058"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಗೊತ್ತೈತಿ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:955c70aaa1456b232a63",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "61",
+          "mapping_id": "word-059"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಏನ್ಲೆ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:03de1295284f3164146b",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "62",
+          "mapping_id": "word-060"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ನನಗ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:f128c06b72cb667f7b96",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "63",
+          "mapping_id": "word-061"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ನಮ್ದ್ರಾಗ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:96b00f5e35bd9d6a9cb6",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "64",
+          "mapping_id": "word-062"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಅದರೊಳಗ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:d0f546882d65b4a872d4",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "65",
+          "mapping_id": "word-063"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಸಿಕ್ತಿತ್ರಿ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:955ac400dc98fc4e0831",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "66",
+          "mapping_id": "word-064"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:e6a8623d27409ac4b310",
+      "relation": "HAS_FORM",
+      "target": "mform:aafa83c4c354fc41444b",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "67",
+          "mapping_id": "word-065"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:aafa83c4c354fc41444b",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಹಚ್ಚಿವಿರಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "67",
+          "mapping_id": "word-065"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:aafa83c4c354fc41444b",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಹಚ್ಚಿದ್ದೇವೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "67",
+          "mapping_id": "word-065"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:aafa83c4c354fc41444b",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "67",
+          "mapping_id": "word-065"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:aafa83c4c354fc41444b",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:past",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "67",
+          "mapping_id": "word-065"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ನೀರಾಗ್",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:b074d49f4e6214aea177",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "68",
+          "mapping_id": "word-066"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಬ್ಯಾಳೆ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:bc88fc57a29573c55c16",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "69",
+          "mapping_id": "word-067"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಕುದಿಯೋಕೆ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:dc08843c2a991a65153c",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "70",
+          "mapping_id": "word-068"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:1ed92df653868ac89bd0",
+      "relation": "HAS_FORM",
+      "target": "mform:f72283f8f41e6f65d8b7",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "71",
+          "mapping_id": "word-069"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:f72283f8f41e6f65d8b7",
+      "relation": "REALISED_AS",
+      "target": "dialect:ತೊಳ್ಕೊಳ್ಳಾಕತ್ತೀನಿರಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "71",
+          "mapping_id": "word-069"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:f72283f8f41e6f65d8b7",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ತೊಳೆದುಕೊಳ್ಳುತ್ತೇನೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "71",
+          "mapping_id": "word-069"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:f72283f8f41e6f65d8b7",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "71",
+          "mapping_id": "word-069"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:f72283f8f41e6f65d8b7",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:future",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "71",
+          "mapping_id": "word-069"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಬರಂಗಿಲ್ಲ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:10af419aa839d899331c",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "72",
+          "mapping_id": "word-070"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಕುದ್ದಾವ್ರಿ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:329ba4ff18f1be383b7c",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "73",
+          "mapping_id": "word-071"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಆಗಿತ್ರಿ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:d9e34d61d719dbe9ea5f",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "74",
+          "mapping_id": "word-072"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಭಾಂಡೆದಾಗ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:d377ba3b90fa872a96d5",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "75",
+          "mapping_id": "word-073"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ತಯಾರ್ರಿ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:177ce7f6c45e087b093e",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "76",
+          "mapping_id": "word-074"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಟಮಾಟಿ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:65eedd71af1fc8e84ccd",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "77",
+          "mapping_id": "word-075"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಮ್ಯಾಗ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:72ea12d3b3b54be60e00",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "78",
+          "mapping_id": "word-076"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಚಲೋ ತಂಗ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:c5b9df136d952737ccc0",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "79",
+          "mapping_id": "word-077"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:2066eea7a3b497c0d054",
+      "relation": "HAS_FORM",
+      "target": "mform:ebf68a415f23492f953f",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "80",
+          "mapping_id": "word-078"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:ebf68a415f23492f953f",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಹಾಕ್ತೀನ್ರಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "80",
+          "mapping_id": "word-078"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:ebf68a415f23492f953f",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಹಾಕುತ್ತೇನೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "80",
+          "mapping_id": "word-078"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:ebf68a415f23492f953f",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "80",
+          "mapping_id": "word-078"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:ebf68a415f23492f953f",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:future",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "80",
+          "mapping_id": "word-078"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಮಸ್ತ್",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:23d02c125a48304df222",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "81",
+          "mapping_id": "word-079"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ತಿಳ್ಕೊಂಡಿನಿ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:56b4e9a6743000a346aa",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "82",
+          "mapping_id": "word-080"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:1c780c04b173a4c1b757",
+      "relation": "HAS_FORM",
+      "target": "mform:4aa14622e40f3865c796",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "83",
+          "mapping_id": "word-081"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:4aa14622e40f3865c796",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಹೇಳ್ಯಾರಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "83",
+          "mapping_id": "word-081"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:4aa14622e40f3865c796",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಹೇಳಿದ್ದಾರೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "83",
+          "mapping_id": "word-081"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:4aa14622e40f3865c796",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "83",
+          "mapping_id": "word-081"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:4aa14622e40f3865c796",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:past",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "83",
+          "mapping_id": "word-081"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಹೌದನ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:25c1edf1bfa544c33868",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "84",
+          "mapping_id": "word-082"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ನೀರಾಗ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:b074d49f4e6214aea177",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "85",
+          "mapping_id": "word-083"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:e9dd0fbcefb152943ca5",
+      "relation": "HAS_FORM",
+      "target": "mform:df80ee92e42fe26eee30",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "86",
+          "mapping_id": "word-084"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:df80ee92e42fe26eee30",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಬರ್ತೈತಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "86",
+          "mapping_id": "word-084"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:df80ee92e42fe26eee30",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಬರುತ್ತದೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "86",
+          "mapping_id": "word-084"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:df80ee92e42fe26eee30",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "86",
+          "mapping_id": "word-084"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:df80ee92e42fe26eee30",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:present",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "86",
+          "mapping_id": "word-084"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಅರ್ಧಿದ್ದು",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:655dc7c474569a866390",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "87",
+          "mapping_id": "word-085"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಒಲಿ ಮ್ಯಾಗ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:3fac007cbd42cabd6175",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "88",
+          "mapping_id": "word-086"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಬಟಾಟಿ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:b6c15bdead1c22e64d26",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "89",
+          "mapping_id": "word-087"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಉಣ್ರಿ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:81a63f4d65c6ed175aa4",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "90",
+          "mapping_id": "word-088"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಬ್ಯಾಸ್ಗೆ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:19dd9a8eba2de9ad9464",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "91",
+          "mapping_id": "word-089"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಆರಕ್ಕೆ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:909c0da260e0c839dc5d",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "92",
+          "mapping_id": "word-090"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:a3583cfdc88345669dcc",
+      "relation": "HAS_FORM",
+      "target": "mform:cc0992f03ce31ca1daa6",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "93",
+          "mapping_id": "word-091"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:cc0992f03ce31ca1daa6",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಕಾಯ್ತಂದ್ರ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "93",
+          "mapping_id": "word-091"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:cc0992f03ce31ca1daa6",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಕಾಯಿಸಿದರೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "93",
+          "mapping_id": "word-091"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:cc0992f03ce31ca1daa6",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "93",
+          "mapping_id": "word-091"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:cc0992f03ce31ca1daa6",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:conditional",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "93",
+          "mapping_id": "word-091"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ದೇವತಾಗ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:1bdee178fe3c8e452b6a",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "94",
+          "mapping_id": "word-092"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಬಾಂಡ್ಲಿ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:1713178df7c51160cfa8",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "95",
+          "mapping_id": "word-093"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ತುಕ್ಕಡಿ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:3b24b10d24163f29804c",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "96",
+          "mapping_id": "word-094"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಕೊಡ್ತಿತ್ರಿ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:9cf7bfec05d6561c070f",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "97",
+          "mapping_id": "word-095"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಮಾವಿನ ಹಣ್ಣಿನ ಗೊಬ್ಬ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:20ceab643f3166849be6",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "98",
+          "mapping_id": "word-096"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಗಂಟಲ್ದಾಗೆ ಕೆರ್ಸಂಗಿಲ್ಲ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:7080c148157e26366bd1",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "99",
+          "mapping_id": "word-097"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಹಡಪಾಡಿಲ್ಲದೆ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:26d14f9ab0c002f4f24d",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "100",
+          "mapping_id": "word-098"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಕುಡಿಯಕೆ ಇಡ್ತಿನಿ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:55de35c8973395af9f50",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "101",
+          "mapping_id": "word-099"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಮ್ಯಾಗಿನ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:aa5a6be257008dc318e6",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "102",
+          "mapping_id": "word-100"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಯತ್ತುಹಾಕೊಂತಿನಿ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:bb71aca139e80df60a49",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "103",
+          "mapping_id": "word-101"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ದಾಲ್ಚೀನಿ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:c4a3bca2380472c46942",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "104",
+          "mapping_id": "word-102"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಅಲ್ಲ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:3160be1130a71162ec98",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "105",
+          "mapping_id": "word-103"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಸಣ್ಣಗೆ ಹರುದಿಟ್ಟುಕೊಂತಿನಿ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:ba72ca3374af27737b49",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "106",
+          "mapping_id": "word-104"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಯಾದ್ಲಬಾದ್ಲ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:1294ebffd4b1d2fd6596",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "107",
+          "mapping_id": "word-105"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಗಡಿಗ್ಯಾಗ ಹಾಕಿ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:b6134562c4513b297ac5",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "108",
+          "mapping_id": "word-106"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಮಗ್ಗುಸ್ಕೊಂತಿನಿ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:0935d0278394a965eb93",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "109",
+          "mapping_id": "word-107"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಜಜ್ಜುಕೊಂತಿನಿ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:bacfd75e87aa04308c4f",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "110",
+          "mapping_id": "word-108"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಖಳ ಖಳ ಖುದಿತೈತೆ ರೀ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:d4118ef693e434ba593a",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "111",
+          "mapping_id": "word-109"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಚಟಾ ಪಟಾ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:b471b066c0d3d61f1f8a",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "112",
+          "mapping_id": "word-110"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಭಾರಿ ಆಗೈತಿ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:7a454c6a10806f539c2c",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "113",
+          "mapping_id": "word-111"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಗಡಿಗೆ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:c5386a142d46714282f0",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "114",
+          "mapping_id": "word-112"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಖಾಸು ಬರ್ತತೆ ಮೈಯಾಗ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:4e57f495ae9b8ec38f23",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "115",
+          "mapping_id": "word-113"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಹವೆಜ್ ಪುಡಿ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:93b79d41462e92b56804",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "116",
+          "mapping_id": "word-114"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಕಟ ಕಟ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:8fa299915f4dd003b450",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "117",
+          "mapping_id": "word-115"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ತಡಾಗಿತ್ತು",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:f642802a1812b8c995aa",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "118",
+          "mapping_id": "word-116"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಅವ್ನ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:b8df928564a05235d355",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "121",
+          "mapping_id": "word-117"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಅವ್ನು",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:4a753b7bc005409e304c",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "122",
+          "mapping_id": "word-118"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಅವ್ರು",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:bdb38f666aa218942f5e",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "123",
+          "mapping_id": "word-119"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಅವ್ರ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:939388762ee5ae29f52f",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "124",
+          "mapping_id": "word-120"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಇವ್ನು",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:8b51c87115575785408d",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "125",
+          "mapping_id": "word-121"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಇವ್ನ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:4838a6a2eca17ff4bb24",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "126",
+          "mapping_id": "word-122"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಇವ್ರು",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:655461f507bae13488ca",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "127",
+          "mapping_id": "word-123"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಇವ್ರ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:ada89e5404e4183162a1",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "128",
+          "mapping_id": "word-124"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಯಾರ್ನ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:9ca7a318526c8983cc80",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "129",
+          "mapping_id": "word-125"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಯಾರ್ದು",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:3b586db5bc4f49bfdcd9",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "130",
+          "mapping_id": "word-126"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಯಾಕ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:81d31c610f5cf474ca66",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "131",
+          "mapping_id": "word-127"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಯಾಕಂದ್ರ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:531c1e5c97ba70a4b901",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "132",
+          "mapping_id": "word-128"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಹ್ಯಾಂಗ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:ff3941a4b5b3e5fdb66b",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "133",
+          "mapping_id": "word-129"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಹಿಂಗ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:b0d512443794f9b0f34b",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "134",
+          "mapping_id": "word-130"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಹಂಗ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:8219b1c81dd172c3e7f7",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "135",
+          "mapping_id": "word-131"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಹಂಗಂದ್ರ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:cf4b04c4e9cb1192e35b",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "136",
+          "mapping_id": "word-132"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಎಲ್ಲಿಗ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:3a54f00d9b1e9515055c",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "137",
+          "mapping_id": "word-133"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಅಲ್ಲಿಗ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:53c9627992874a6d5656",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "138",
+          "mapping_id": "word-134"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಇಲ್ಲಿಗ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:10e7b22ab326aaba93e2",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "139",
+          "mapping_id": "word-135"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಎಲ್ಲಿಂದ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:6fde56b3760f45a9d3c6",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "140",
+          "mapping_id": "word-136"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಅಲ್ಲಿಂದ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:6fff4e5a5dbe05fe9937",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "141",
+          "mapping_id": "word-137"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಇಲ್ಲಿಂದ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:702e8c54ef046c553cfc",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "142",
+          "mapping_id": "word-138"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:12017b256be4591c915b",
+      "relation": "HAS_FORM",
+      "target": "mform:8d09505340ee1fb8a4c6",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "143",
+          "mapping_id": "word-139"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:8d09505340ee1fb8a4c6",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಹೋಗ್ತೀನಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "143",
+          "mapping_id": "word-139"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:8d09505340ee1fb8a4c6",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಹೋಗುತ್ತೇನೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "143",
+          "mapping_id": "word-139"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:8d09505340ee1fb8a4c6",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "143",
+          "mapping_id": "word-139"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:8d09505340ee1fb8a4c6",
+      "relation": "HAS_FEATURE",
+      "target": "feature:person:first",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "143",
+          "mapping_id": "word-139"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:8d09505340ee1fb8a4c6",
+      "relation": "HAS_FEATURE",
+      "target": "feature:number:singular",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "143",
+          "mapping_id": "word-139"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:8d09505340ee1fb8a4c6",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:future",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "143",
+          "mapping_id": "word-139"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:e9dd0fbcefb152943ca5",
+      "relation": "HAS_FORM",
+      "target": "mform:4771fd52574739d4c131",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "144",
+          "mapping_id": "word-140"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:4771fd52574739d4c131",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಬರ್ತೀನಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "144",
+          "mapping_id": "word-140"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:4771fd52574739d4c131",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಬರುತ್ತೇನೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "144",
+          "mapping_id": "word-140"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:4771fd52574739d4c131",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "144",
+          "mapping_id": "word-140"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:4771fd52574739d4c131",
+      "relation": "HAS_FEATURE",
+      "target": "feature:person:first",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "144",
+          "mapping_id": "word-140"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:4771fd52574739d4c131",
+      "relation": "HAS_FEATURE",
+      "target": "feature:number:singular",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "144",
+          "mapping_id": "word-140"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:4771fd52574739d4c131",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:future",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "144",
+          "mapping_id": "word-140"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:21779bab3c18845c6286",
+      "relation": "HAS_FORM",
+      "target": "mform:4b63bcd648e03fdd4202",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "145",
+          "mapping_id": "word-141"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:4b63bcd648e03fdd4202",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಮಾಡ್ತೀನಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "145",
+          "mapping_id": "word-141"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:4b63bcd648e03fdd4202",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಮಾಡುತ್ತೇನೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "145",
+          "mapping_id": "word-141"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:4b63bcd648e03fdd4202",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "145",
+          "mapping_id": "word-141"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:4b63bcd648e03fdd4202",
+      "relation": "HAS_FEATURE",
+      "target": "feature:person:first",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "145",
+          "mapping_id": "word-141"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:4b63bcd648e03fdd4202",
+      "relation": "HAS_FEATURE",
+      "target": "feature:number:singular",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "145",
+          "mapping_id": "word-141"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:4b63bcd648e03fdd4202",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:future",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "145",
+          "mapping_id": "word-141"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:1c780c04b173a4c1b757",
+      "relation": "HAS_FORM",
+      "target": "mform:4d8deac34367365feeb8",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "146",
+          "mapping_id": "word-142"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:4d8deac34367365feeb8",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಹೇಳ್ತೀನಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "146",
+          "mapping_id": "word-142"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:4d8deac34367365feeb8",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಹೇಳುತ್ತೇನೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "146",
+          "mapping_id": "word-142"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:4d8deac34367365feeb8",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "146",
+          "mapping_id": "word-142"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:4d8deac34367365feeb8",
+      "relation": "HAS_FEATURE",
+      "target": "feature:person:first",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "146",
+          "mapping_id": "word-142"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:4d8deac34367365feeb8",
+      "relation": "HAS_FEATURE",
+      "target": "feature:number:singular",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "146",
+          "mapping_id": "word-142"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:4d8deac34367365feeb8",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:future",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "146",
+          "mapping_id": "word-142"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:393f5b9d365047c2d95f",
+      "relation": "HAS_FORM",
+      "target": "mform:f1ef8197c09f9c55f768",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "147",
+          "mapping_id": "word-143"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:f1ef8197c09f9c55f768",
+      "relation": "REALISED_AS",
+      "target": "dialect:ನೋಡ್ತೀನಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "147",
+          "mapping_id": "word-143"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:f1ef8197c09f9c55f768",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ನೋಡುತ್ತೇನೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "147",
+          "mapping_id": "word-143"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:f1ef8197c09f9c55f768",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "147",
+          "mapping_id": "word-143"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:f1ef8197c09f9c55f768",
+      "relation": "HAS_FEATURE",
+      "target": "feature:person:first",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "147",
+          "mapping_id": "word-143"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:f1ef8197c09f9c55f768",
+      "relation": "HAS_FEATURE",
+      "target": "feature:number:singular",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "147",
+          "mapping_id": "word-143"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:f1ef8197c09f9c55f768",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:future",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "147",
+          "mapping_id": "word-143"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:fefea3219306345fbcf6",
+      "relation": "HAS_FORM",
+      "target": "mform:efd953fcb295457a1c92",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "148",
+          "mapping_id": "word-144"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:efd953fcb295457a1c92",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಕೇಳ್ತೀನಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "148",
+          "mapping_id": "word-144"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:efd953fcb295457a1c92",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಕೇಳುತ್ತೇನೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "148",
+          "mapping_id": "word-144"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:efd953fcb295457a1c92",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "148",
+          "mapping_id": "word-144"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:efd953fcb295457a1c92",
+      "relation": "HAS_FEATURE",
+      "target": "feature:person:first",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "148",
+          "mapping_id": "word-144"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:efd953fcb295457a1c92",
+      "relation": "HAS_FEATURE",
+      "target": "feature:number:singular",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "148",
+          "mapping_id": "word-144"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:efd953fcb295457a1c92",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:future",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "148",
+          "mapping_id": "word-144"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:5a0073108ec8ec183964",
+      "relation": "HAS_FORM",
+      "target": "mform:2f498655cb4e8131510d",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "149",
+          "mapping_id": "word-145"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:2f498655cb4e8131510d",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಕೊಡ್ತೀನಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "149",
+          "mapping_id": "word-145"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:2f498655cb4e8131510d",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಕೊಡುತ್ತೇನೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "149",
+          "mapping_id": "word-145"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:2f498655cb4e8131510d",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "149",
+          "mapping_id": "word-145"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:2f498655cb4e8131510d",
+      "relation": "HAS_FEATURE",
+      "target": "feature:person:first",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "149",
+          "mapping_id": "word-145"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:2f498655cb4e8131510d",
+      "relation": "HAS_FEATURE",
+      "target": "feature:number:singular",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "149",
+          "mapping_id": "word-145"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:2f498655cb4e8131510d",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:future",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "149",
+          "mapping_id": "word-145"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:74806f13a3215b0539f6",
+      "relation": "HAS_FORM",
+      "target": "mform:71c0ad2665fcf8ab042b",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "150",
+          "mapping_id": "word-146"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:71c0ad2665fcf8ab042b",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಇಡ್ತೀನಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "150",
+          "mapping_id": "word-146"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:71c0ad2665fcf8ab042b",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಇಡುತ್ತೇನೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "150",
+          "mapping_id": "word-146"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:71c0ad2665fcf8ab042b",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "150",
+          "mapping_id": "word-146"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:71c0ad2665fcf8ab042b",
+      "relation": "HAS_FEATURE",
+      "target": "feature:person:first",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "150",
+          "mapping_id": "word-146"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:71c0ad2665fcf8ab042b",
+      "relation": "HAS_FEATURE",
+      "target": "feature:number:singular",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "150",
+          "mapping_id": "word-146"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:71c0ad2665fcf8ab042b",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:future",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "150",
+          "mapping_id": "word-146"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:5a24682cd3fe78f8dc8e",
+      "relation": "HAS_FORM",
+      "target": "mform:0fd76ddb8a890f1c122e",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "151",
+          "mapping_id": "word-147"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:0fd76ddb8a890f1c122e",
+      "relation": "REALISED_AS",
+      "target": "dialect:ತಿಂತೀನಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "151",
+          "mapping_id": "word-147"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:0fd76ddb8a890f1c122e",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ತಿನ್ನುತ್ತೇನೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "151",
+          "mapping_id": "word-147"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:0fd76ddb8a890f1c122e",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "151",
+          "mapping_id": "word-147"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:0fd76ddb8a890f1c122e",
+      "relation": "HAS_FEATURE",
+      "target": "feature:person:first",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "151",
+          "mapping_id": "word-147"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:0fd76ddb8a890f1c122e",
+      "relation": "HAS_FEATURE",
+      "target": "feature:number:singular",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "151",
+          "mapping_id": "word-147"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:0fd76ddb8a890f1c122e",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:future",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "151",
+          "mapping_id": "word-147"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:1921a15b864d377023c0",
+      "relation": "HAS_FORM",
+      "target": "mform:bd9b5307da8b70645355",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "152",
+          "mapping_id": "word-148"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:bd9b5307da8b70645355",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಕುಡಿತೀನಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "152",
+          "mapping_id": "word-148"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:bd9b5307da8b70645355",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಕುಡಿಯುತ್ತೇನೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "152",
+          "mapping_id": "word-148"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:bd9b5307da8b70645355",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "152",
+          "mapping_id": "word-148"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:bd9b5307da8b70645355",
+      "relation": "HAS_FEATURE",
+      "target": "feature:person:first",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "152",
+          "mapping_id": "word-148"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:bd9b5307da8b70645355",
+      "relation": "HAS_FEATURE",
+      "target": "feature:number:singular",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "152",
+          "mapping_id": "word-148"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:bd9b5307da8b70645355",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:future",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "152",
+          "mapping_id": "word-148"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಜಾಸ್ತಿ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:c74ea75c260e0aa5f523",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "153",
+          "mapping_id": "word-149"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಕಮ್ಮಿ",
+      "relation": "NORMALIZES_TO",
+      "target": "lex:faed7a2055f0057663fd",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "154",
+          "mapping_id": "word-150"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಹೋಗ್ತೀನಿ",
+      "relation": "INSTANCE_OF_PATTERN",
+      "target": "pattern:NK_VERB_FUTURE_1SG_TINI",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "143",
+          "mapping_id": "word-139"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಬರ್ತೀನಿ",
+      "relation": "INSTANCE_OF_PATTERN",
+      "target": "pattern:NK_VERB_FUTURE_1SG_TINI",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "144",
+          "mapping_id": "word-140"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಮಾಡ್ತೀನಿ",
+      "relation": "INSTANCE_OF_PATTERN",
+      "target": "pattern:NK_VERB_FUTURE_1SG_TINI",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "145",
+          "mapping_id": "word-141"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಹೇಳ್ತೀನಿ",
+      "relation": "INSTANCE_OF_PATTERN",
+      "target": "pattern:NK_VERB_FUTURE_1SG_TINI",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "146",
+          "mapping_id": "word-142"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ನೋಡ್ತೀನಿ",
+      "relation": "INSTANCE_OF_PATTERN",
+      "target": "pattern:NK_VERB_FUTURE_1SG_TINI",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "147",
+          "mapping_id": "word-143"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಕೇಳ್ತೀನಿ",
+      "relation": "INSTANCE_OF_PATTERN",
+      "target": "pattern:NK_VERB_FUTURE_1SG_TINI",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "148",
+          "mapping_id": "word-144"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಕೊಡ್ತೀನಿ",
+      "relation": "INSTANCE_OF_PATTERN",
+      "target": "pattern:NK_VERB_FUTURE_1SG_TINI",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "149",
+          "mapping_id": "word-145"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಇಡ್ತೀನಿ",
+      "relation": "INSTANCE_OF_PATTERN",
+      "target": "pattern:NK_VERB_FUTURE_1SG_TINI",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "150",
+          "mapping_id": "word-146"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ತಿಂತೀನಿ",
+      "relation": "INSTANCE_OF_PATTERN",
+      "target": "pattern:NK_VERB_FUTURE_1SG_TINI",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "151",
+          "mapping_id": "word-147"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಕುಡಿತೀನಿ",
+      "relation": "INSTANCE_OF_PATTERN",
+      "target": "pattern:NK_VERB_FUTURE_1SG_TINI",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "152",
+          "mapping_id": "word-148"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    }
+  ]
+}
