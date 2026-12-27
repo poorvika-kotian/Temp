@@ -1,0 +1,2990 @@
+{
+  "schema_version": "3.0",
+  "phase": "verb_refinement",
+  "nodes": [
+    {
+      "id": "lex:4b28756a2d6f8ad84b27",
+      "type": "LEXICAL_ENTRY",
+      "label": "ತೋರಿಸು",
+      "lemma": "ತೋರಿಸು"
+    },
+    {
+      "id": "mform:66b870469b1d09b17ec1",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ತೋರ್ಸ + ಕತ್ತಿನಿ",
+      "lemma": "ತೋರಿಸು",
+      "dialect_segmentation": "ತೋರ್ಸ + ಕತ್ತಿನಿ",
+      "standard_segmentation": "ತೋರಿಸು + ತ್ತಿದ್ದೇನೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "tense": "present",
+        "aspect": "progressive"
+      }
+    },
+    {
+      "id": "dialect:ತೋರ್ಸಕತ್ತಿನಿ",
+      "type": "DIALECT_FORM",
+      "label": "ತೋರ್ಸಕತ್ತಿನಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "standard:ತೋರಿಸುತ್ತಿದ್ದೇನೆ",
+      "type": "STANDARD_FORM",
+      "label": "ತೋರಿಸುತ್ತಿದ್ದೇನೆ",
+      "lemma": "ತೋರಿಸು"
+    },
+    {
+      "id": "feature:part_of_speech:verb",
+      "type": "MORPHOLOGICAL_FEATURE",
+      "label": "verb",
+      "feature": "part_of_speech"
+    },
+    {
+      "id": "feature:tense:present",
+      "type": "MORPHOLOGICAL_FEATURE",
+      "label": "present",
+      "feature": "tense"
+    },
+    {
+      "id": "feature:aspect:progressive",
+      "type": "MORPHOLOGICAL_FEATURE",
+      "label": "progressive",
+      "feature": "aspect"
+    },
+    {
+      "id": "lex:b879556de2619da7556c",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಮಾಡು",
+      "lemma": "ಮಾಡು"
+    },
+    {
+      "id": "mform:1cca77371a586b90c583",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಮಾಡ್ + ಕತ್ತಿನಿ",
+      "lemma": "ಮಾಡು",
+      "dialect_segmentation": "ಮಾಡ್ + ಕತ್ತಿನಿ",
+      "standard_segmentation": "ಮಾಡು + ತ್ತಿದ್ದೇನೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "tense": "present",
+        "aspect": "progressive"
+      }
+    },
+    {
+      "id": "dialect:ಮಾಡಕತ್ತಿನಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಮಾಡಕತ್ತಿನಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "standard:ಮಾಡುತ್ತಿದ್ದೇನೆ",
+      "type": "STANDARD_FORM",
+      "label": "ಮಾಡುತ್ತಿದ್ದೇನೆ",
+      "lemma": "ಮಾಡು"
+    },
+    {
+      "id": "lex:93ade6fd309c637ba1d0",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಹಾಕಿಕೊಳ್ಳು",
+      "lemma": "ಹಾಕಿಕೊಳ್ಳು"
+    },
+    {
+      "id": "mform:fcad7d2fda2691474f61",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಹಾಕ್ + ಕೊಳ್ಳ + ಕತ್ತಿನಿ",
+      "lemma": "ಹಾಕಿಕೊಳ್ಳು",
+      "dialect_segmentation": "ಹಾಕ್ + ಕೊಳ್ಳ + ಕತ್ತಿನಿ",
+      "standard_segmentation": "ಹಾಕಿಕೊಳ್ಳು + ತ್ತಿದ್ದೇನೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "tense": "present",
+        "aspect": "progressive"
+      }
+    },
+    {
+      "id": "dialect:ಹಾಕೊಳ್ಳಕತ್ತಿನಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಹಾಕೊಳ್ಳಕತ್ತಿನಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "standard:ಹಾಕಿಕೊಳ್ಳುತ್ತಿದ್ದೇನೆ",
+      "type": "STANDARD_FORM",
+      "label": "ಹಾಕಿಕೊಳ್ಳುತ್ತಿದ್ದೇನೆ",
+      "lemma": "ಹಾಕಿಕೊಳ್ಳು"
+    },
+    {
+      "id": "lex:1367bb10ae0ea0418d2d",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಉದುರಿಸು",
+      "lemma": "ಉದುರಿಸು"
+    },
+    {
+      "id": "mform:4deead893e4fcfaddab3",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಉದಿರಿಸ್ + ಕತ್ತಿನಿ",
+      "lemma": "ಉದುರಿಸು",
+      "dialect_segmentation": "ಉದಿರಿಸ್ + ಕತ್ತಿನಿ",
+      "standard_segmentation": "ಉದುರಿಸು + ತ್ತಿದ್ದೇನೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "tense": "present",
+        "aspect": "progressive"
+      }
+    },
+    {
+      "id": "dialect:ಉದಿರಿಸಕತ್ತಿನಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಉದಿರಿಸಕತ್ತಿನಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "standard:ಉದುರಿಸುತ್ತಿದ್ದೇನೆ",
+      "type": "STANDARD_FORM",
+      "label": "ಉದುರಿಸುತ್ತಿದ್ದೇನೆ",
+      "lemma": "ಉದುರಿಸು"
+    },
+    {
+      "id": "lex:ea5cde547a53fa1462d1",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಕಾಣು",
+      "lemma": "ಕಾಣು"
+    },
+    {
+      "id": "mform:c17932b74db354c7795a",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಕನ್ + ಸ + ಕತ್ತಾವ",
+      "lemma": "ಕಾಣು",
+      "dialect_segmentation": "ಕನ್ + ಸ + ಕತ್ತಾವ",
+      "standard_segmentation": "ಕಾಣು + ಇಸುತ್ತದೆ?",
+      "features": {
+        "part_of_speech": "verb",
+        "tense": "present"
+      }
+    },
+    {
+      "id": "dialect:ಕನ್ಸಕತ್ತಾವ",
+      "type": "DIALECT_FORM",
+      "label": "ಕನ್ಸಕತ್ತಾವ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "standard:ಕಾಣಿಸುತ್ತದೆ",
+      "type": "STANDARD_FORM",
+      "label": "ಕಾಣಿಸುತ್ತದೆ",
+      "lemma": "ಕಾಣು"
+    },
+    {
+      "id": "lex:eb3b4b6b2018f01116fd",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಆಗು",
+      "lemma": "ಆಗು"
+    },
+    {
+      "id": "mform:cf6d60fb490812751459",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಇಷ್ಟ + ಆಗ + ಕತ್ತೈತಿ",
+      "lemma": "ಆಗು",
+      "dialect_segmentation": "ಇಷ್ಟ + ಆಗ + ಕತ್ತೈತಿ",
+      "standard_segmentation": "ಇಷ್ಟ + ಆಗು + ತ್ತಿದೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "tense": "present",
+        "aspect": "progressive"
+      }
+    },
+    {
+      "id": "dialect:ಇಷ್ಟಾಗಕತ್ತೈತಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಇಷ್ಟಾಗಕತ್ತೈತಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "standard:ಇಷ್ಟಾಗುತ್ತಿದೆ",
+      "type": "STANDARD_FORM",
+      "label": "ಇಷ್ಟಾಗುತ್ತಿದೆ",
+      "lemma": "ಆಗು"
+    },
+    {
+      "id": "lex:bb7fe73d501803a69eaf",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಹೊರಡು",
+      "lemma": "ಹೊರಡು"
+    },
+    {
+      "id": "mform:52f978343f7631f1acdc",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಹೊಂಟಿ + ದ್ವಿ",
+      "lemma": "ಹೊರಡು",
+      "dialect_segmentation": "ಹೊಂಟಿ + ದ್ವಿ",
+      "standard_segmentation": "ಹೊರಡು + ಇದ್ದ್ವಿ",
+      "features": {
+        "part_of_speech": "verb",
+        "tense": "past"
+      }
+    },
+    {
+      "id": "dialect:ಹೊಂಟಿದ್ವಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಹೊಂಟಿದ್ವಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "standard:ಹೊರಟಿದ್ದ್ವಿ",
+      "type": "STANDARD_FORM",
+      "label": "ಹೊರಟಿದ್ದ್ವಿ",
+      "lemma": "ಹೊರಡು"
+    },
+    {
+      "id": "feature:tense:past",
+      "type": "MORPHOLOGICAL_FEATURE",
+      "label": "past",
+      "feature": "tense"
+    },
+    {
+      "id": "mform:326d79dcdf9770b2613a",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಮಾಡ್ + ಆ + ಕತ್ತೀನಿರಿ",
+      "lemma": "ಮಾಡು",
+      "dialect_segmentation": "ಮಾಡ್ + ಆ + ಕತ್ತೀನಿರಿ",
+      "standard_segmentation": "ಮಾಡು + ತ್ತೇನೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "tense": "future"
+      }
+    },
+    {
+      "id": "dialect:ಮಾಡಾಕತ್ತೀನಿರಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಮಾಡಾಕತ್ತೀನಿರಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "standard:ಮಾಡುತ್ತೇನೆ",
+      "type": "STANDARD_FORM",
+      "label": "ಮಾಡುತ್ತೇನೆ",
+      "lemma": "ಮಾಡು"
+    },
+    {
+      "id": "feature:tense:future",
+      "type": "MORPHOLOGICAL_FEATURE",
+      "label": "future",
+      "feature": "tense"
+    },
+    {
+      "id": "mform:a0cacfbeb0618c580b10",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಮಾಡ್ + ತೀನಿ",
+      "lemma": "ಮಾಡು",
+      "dialect_segmentation": "ಮಾಡ್ + ತೀನಿ",
+      "standard_segmentation": "ಮಾಡು + ತ್ತೇನೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "person": "first",
+        "number": "singular",
+        "tense": "future"
+      }
+    },
+    {
+      "id": "dialect:ಮಾಡ್ತೀನಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಮಾಡ್ತೀನಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "feature:person:first",
+      "type": "MORPHOLOGICAL_FEATURE",
+      "label": "first",
+      "feature": "person"
+    },
+    {
+      "id": "feature:number:singular",
+      "type": "MORPHOLOGICAL_FEATURE",
+      "label": "singular",
+      "feature": "number"
+    },
+    {
+      "id": "lex:be0fee8c8cde62b283d3",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಹಚ್ಚು",
+      "lemma": "ಹಚ್ಚು"
+    },
+    {
+      "id": "mform:382224236e076656b646",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಹಚ್ + ಚಿ + ವಿರಿ",
+      "lemma": "ಹಚ್ಚು",
+      "dialect_segmentation": "ಹಚ್ + ಚಿ + ವಿರಿ",
+      "standard_segmentation": "ಹಚ್ಚು + ಇದ್ದೇವೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "tense": "past"
+      }
+    },
+    {
+      "id": "dialect:ಹಚ್ಚಿವಿರಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಹಚ್ಚಿವಿರಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "standard:ಹಚ್ಚಿದ್ದೇವೆ",
+      "type": "STANDARD_FORM",
+      "label": "ಹಚ್ಚಿದ್ದೇವೆ",
+      "lemma": "ಹಚ್ಚು"
+    },
+    {
+      "id": "lex:4aea08ab6b2f2b6c3f41",
+      "type": "LEXICAL_ENTRY",
+      "label": "ತೊಳೆಯಿಕೊಳ್ಳು",
+      "lemma": "ತೊಳೆಯಿಕೊಳ್ಳು"
+    },
+    {
+      "id": "mform:73f36526327b7368a8dd",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ತೊಳ್ + ಕೊಳ್ಳ + ಆ + ಕತ್ತೀನಿರಿ",
+      "lemma": "ತೊಳೆಯಿಕೊಳ್ಳು",
+      "dialect_segmentation": "ತೊಳ್ + ಕೊಳ್ಳ + ಆ + ಕತ್ತೀನಿರಿ",
+      "standard_segmentation": "ತೊಳೆದುಕೊಳ್ಳು + ತ್ತೇನೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "tense": "future"
+      }
+    },
+    {
+      "id": "dialect:ತೊಳ್ಕೊಳ್ಳಾಕತ್ತೀನಿರಿ",
+      "type": "DIALECT_FORM",
+      "label": "ತೊಳ್ಕೊಳ್ಳಾಕತ್ತೀನಿರಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "standard:ತೊಳೆದುಕೊಳ್ಳುತ್ತೇನೆ",
+      "type": "STANDARD_FORM",
+      "label": "ತೊಳೆದುಕೊಳ್ಳುತ್ತೇನೆ",
+      "lemma": "ತೊಳೆಯಿಕೊಳ್ಳು"
+    },
+    {
+      "id": "lex:9fdd41d1971dd6e510bd",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಹಾಕು",
+      "lemma": "ಹಾಕು"
+    },
+    {
+      "id": "mform:a486034417df2ab554c6",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಹಾಕ್ + ತೀನ್ರಿ",
+      "lemma": "ಹಾಕು",
+      "dialect_segmentation": "ಹಾಕ್ + ತೀನ್ರಿ",
+      "standard_segmentation": "ಹಾಕು + ತ್ತೇನೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "tense": "future"
+      }
+    },
+    {
+      "id": "dialect:ಹಾಕ್ತೀನ್ರಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಹಾಕ್ತೀನ್ರಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "standard:ಹಾಕುತ್ತೇನೆ",
+      "type": "STANDARD_FORM",
+      "label": "ಹಾಕುತ್ತೇನೆ",
+      "lemma": "ಹಾಕು"
+    },
+    {
+      "id": "lex:4e82059beb05b6aa0915",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಹೇಳು",
+      "lemma": "ಹೇಳು"
+    },
+    {
+      "id": "mform:722ad4d2910991056b54",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಹೇಳ್ + ಯಾರಿ",
+      "lemma": "ಹೇಳು",
+      "dialect_segmentation": "ಹೇಳ್ + ಯಾರಿ",
+      "standard_segmentation": "ಹೇಳು + ಇದ್ದಾರೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "tense": "past"
+      }
+    },
+    {
+      "id": "dialect:ಹೇಳ್ಯಾರಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಹೇಳ್ಯಾರಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "standard:ಹೇಳಿದ್ದಾರೆ",
+      "type": "STANDARD_FORM",
+      "label": "ಹೇಳಿದ್ದಾರೆ",
+      "lemma": "ಹೇಳು"
+    },
+    {
+      "id": "lex:89483b418421b70cff64",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಬರು",
+      "lemma": "ಬರು"
+    },
+    {
+      "id": "mform:6153ddb0fe0aa16f4237",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಬರ್ + ತೈತಿ",
+      "lemma": "ಬರು",
+      "dialect_segmentation": "ಬರ್ + ತೈತಿ",
+      "standard_segmentation": "ಬರು + ತ್ತದೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "tense": "present"
+      }
+    },
+    {
+      "id": "dialect:ಬರ್ತೈತಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಬರ್ತೈತಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "standard:ಬರುತ್ತದೆ",
+      "type": "STANDARD_FORM",
+      "label": "ಬರುತ್ತದೆ",
+      "lemma": "ಬರು"
+    },
+    {
+      "id": "lex:2a878a5310679b6930a4",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಕಾಯಿ",
+      "lemma": "ಕಾಯಿ"
+    },
+    {
+      "id": "mform:6a45b4961905909455b4",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಕಾಯ್ + ತ್ + ಅಂದ್ರ",
+      "lemma": "ಕಾಯಿ",
+      "dialect_segmentation": "ಕಾಯ್ + ತ್ + ಅಂದ್ರ",
+      "standard_segmentation": "ಕಾಯಿ + ಇಸಿದರೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "mood": "conditional"
+      }
+    },
+    {
+      "id": "dialect:ಕಾಯ್ತಂದ್ರ",
+      "type": "DIALECT_FORM",
+      "label": "ಕಾಯ್ತಂದ್ರ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "standard:ಕಾಯಿಸಿದರೆ",
+      "type": "STANDARD_FORM",
+      "label": "ಕಾಯಿಸಿದರೆ",
+      "lemma": "ಕಾಯಿ"
+    },
+    {
+      "id": "feature:mood:conditional",
+      "type": "MORPHOLOGICAL_FEATURE",
+      "label": "conditional",
+      "feature": "mood"
+    },
+    {
+      "id": "lex:c21603ee3126dcf4157e",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಹೋಗು",
+      "lemma": "ಹೋಗು"
+    },
+    {
+      "id": "mform:4f1254618dc8fd66d531",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಹೋಗ್ + ತೀನಿ",
+      "lemma": "ಹೋಗು",
+      "dialect_segmentation": "ಹೋಗ್ + ತೀನಿ",
+      "standard_segmentation": "ಹೋಗು + ತ್ತೇನೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "person": "first",
+        "number": "singular",
+        "tense": "future"
+      }
+    },
+    {
+      "id": "dialect:ಹೋಗ್ತೀನಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಹೋಗ್ತೀನಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "standard:ಹೋಗುತ್ತೇನೆ",
+      "type": "STANDARD_FORM",
+      "label": "ಹೋಗುತ್ತೇನೆ",
+      "lemma": "ಹೋಗು"
+    },
+    {
+      "id": "mform:8622511df7abacb63ad5",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಬರ್ + ತೀನಿ",
+      "lemma": "ಬರು",
+      "dialect_segmentation": "ಬರ್ + ತೀನಿ",
+      "standard_segmentation": "ಬರು + ತ್ತೇನೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "person": "first",
+        "number": "singular",
+        "tense": "future"
+      }
+    },
+    {
+      "id": "dialect:ಬರ್ತೀನಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಬರ್ತೀನಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "standard:ಬರುತ್ತೇನೆ",
+      "type": "STANDARD_FORM",
+      "label": "ಬರುತ್ತೇನೆ",
+      "lemma": "ಬರು"
+    },
+    {
+      "id": "mform:8a7c40064a9f663f5783",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಹೇಳ್ + ತೀನಿ",
+      "lemma": "ಹೇಳು",
+      "dialect_segmentation": "ಹೇಳ್ + ತೀನಿ",
+      "standard_segmentation": "ಹೇಳು + ತ್ತೇನೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "person": "first",
+        "number": "singular",
+        "tense": "future"
+      }
+    },
+    {
+      "id": "dialect:ಹೇಳ್ತೀನಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಹೇಳ್ತೀನಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "standard:ಹೇಳುತ್ತೇನೆ",
+      "type": "STANDARD_FORM",
+      "label": "ಹೇಳುತ್ತೇನೆ",
+      "lemma": "ಹೇಳು"
+    },
+    {
+      "id": "lex:892e99e6bdbe5035e93a",
+      "type": "LEXICAL_ENTRY",
+      "label": "ನೋಡು",
+      "lemma": "ನೋಡು"
+    },
+    {
+      "id": "mform:eebf4e3674f0154051a6",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ನೋಡ್ + ತೀನಿ",
+      "lemma": "ನೋಡು",
+      "dialect_segmentation": "ನೋಡ್ + ತೀನಿ",
+      "standard_segmentation": "ನೋಡು + ತ್ತೇನೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "person": "first",
+        "number": "singular",
+        "tense": "future"
+      }
+    },
+    {
+      "id": "dialect:ನೋಡ್ತೀನಿ",
+      "type": "DIALECT_FORM",
+      "label": "ನೋಡ್ತೀನಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "standard:ನೋಡುತ್ತೇನೆ",
+      "type": "STANDARD_FORM",
+      "label": "ನೋಡುತ್ತೇನೆ",
+      "lemma": "ನೋಡು"
+    },
+    {
+      "id": "lex:f561307e15cde635b125",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಕೇಳು",
+      "lemma": "ಕೇಳು"
+    },
+    {
+      "id": "mform:8bbb60fa30762c50e4bd",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಕೇಳ್ + ತೀನಿ",
+      "lemma": "ಕೇಳು",
+      "dialect_segmentation": "ಕೇಳ್ + ತೀನಿ",
+      "standard_segmentation": "ಕೇಳು + ತ್ತೇನೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "person": "first",
+        "number": "singular",
+        "tense": "future"
+      }
+    },
+    {
+      "id": "dialect:ಕೇಳ್ತೀನಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಕೇಳ್ತೀನಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "standard:ಕೇಳುತ್ತೇನೆ",
+      "type": "STANDARD_FORM",
+      "label": "ಕೇಳುತ್ತೇನೆ",
+      "lemma": "ಕೇಳು"
+    },
+    {
+      "id": "lex:ee6848e6f6dfe75f1b97",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಕೊಡು",
+      "lemma": "ಕೊಡು"
+    },
+    {
+      "id": "mform:6a710c5116d6435a08ea",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಕೊಡ್ + ತೀನಿ",
+      "lemma": "ಕೊಡು",
+      "dialect_segmentation": "ಕೊಡ್ + ತೀನಿ",
+      "standard_segmentation": "ಕೊಡು + ತ್ತೇನೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "person": "first",
+        "number": "singular",
+        "tense": "future"
+      }
+    },
+    {
+      "id": "dialect:ಕೊಡ್ತೀನಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಕೊಡ್ತೀನಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "standard:ಕೊಡುತ್ತೇನೆ",
+      "type": "STANDARD_FORM",
+      "label": "ಕೊಡುತ್ತೇನೆ",
+      "lemma": "ಕೊಡು"
+    },
+    {
+      "id": "lex:7550964a520aff1d2e29",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಇಡು",
+      "lemma": "ಇಡು"
+    },
+    {
+      "id": "mform:2becb89feec33aa40c91",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಇಡ್ + ತೀನಿ",
+      "lemma": "ಇಡು",
+      "dialect_segmentation": "ಇಡ್ + ತೀನಿ",
+      "standard_segmentation": "ಇಡು + ತ್ತೇನೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "person": "first",
+        "number": "singular",
+        "tense": "future"
+      }
+    },
+    {
+      "id": "dialect:ಇಡ್ತೀನಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಇಡ್ತೀನಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "standard:ಇಡುತ್ತೇನೆ",
+      "type": "STANDARD_FORM",
+      "label": "ಇಡುತ್ತೇನೆ",
+      "lemma": "ಇಡು"
+    },
+    {
+      "id": "lex:9a0203232ed677035f89",
+      "type": "LEXICAL_ENTRY",
+      "label": "ತಿನ್ನು",
+      "lemma": "ತಿನ್ನು"
+    },
+    {
+      "id": "mform:3dc17226f1573617d6d5",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ತಿನ್ + ತೀನಿ",
+      "lemma": "ತಿನ್ನು",
+      "dialect_segmentation": "ತಿನ್ + ತೀನಿ",
+      "standard_segmentation": "ತಿನ್ನು + ತ್ತೇನೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "person": "first",
+        "number": "singular",
+        "tense": "future"
+      }
+    },
+    {
+      "id": "dialect:ತಿಂತೀನಿ",
+      "type": "DIALECT_FORM",
+      "label": "ತಿಂತೀನಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "standard:ತಿನ್ನುತ್ತೇನೆ",
+      "type": "STANDARD_FORM",
+      "label": "ತಿನ್ನುತ್ತೇನೆ",
+      "lemma": "ತಿನ್ನು"
+    },
+    {
+      "id": "lex:28667cfb417db7f7ee3a",
+      "type": "LEXICAL_ENTRY",
+      "label": "ಕುಡಿ",
+      "lemma": "ಕುಡಿ"
+    },
+    {
+      "id": "mform:7d4c1b0887634c5da625",
+      "type": "MORPHOLOGICAL_FORM",
+      "label": "ಕುಡಿ + ತೀನಿ",
+      "lemma": "ಕುಡಿ",
+      "dialect_segmentation": "ಕುಡಿ + ತೀನಿ",
+      "standard_segmentation": "ಕುಡಿ + ಯುತ್ತೇನೆ",
+      "features": {
+        "part_of_speech": "verb",
+        "person": "first",
+        "number": "singular",
+        "tense": "future"
+      }
+    },
+    {
+      "id": "dialect:ಕುಡಿತೀನಿ",
+      "type": "DIALECT_FORM",
+      "label": "ಕುಡಿತೀನಿ",
+      "dialect_identity": "North Karnataka Kannada"
+    },
+    {
+      "id": "standard:ಕುಡಿಯುತ್ತೇನೆ",
+      "type": "STANDARD_FORM",
+      "label": "ಕುಡಿಯುತ್ತೇನೆ",
+      "lemma": "ಕುಡಿ"
+    },
+    {
+      "id": "pattern:NK_VERB_FUTURE_1SG_TINI",
+      "type": "DIALECT_PATTERN",
+      "label": "NK_VERB_FUTURE_1SG_TINI",
+      "description": "Observed North Karnataka verb form pattern ending in -ತೀನಿ, mapped to standard future first-person singular realizations in the reviewed examples.",
+      "surface_ending": "ತೀನಿ",
+      "validation_status": "validated_by_speaker",
+      "scope_note": "Supported by the ten reviewed mappings in batch 01; do not assume it applies to every verb/form without further evidence."
+    }
+  ],
+  "edges": [
+    {
+      "source": "lex:4b28756a2d6f8ad84b27",
+      "relation": "HAS_FORM",
+      "target": "mform:66b870469b1d09b17ec1",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "3",
+          "mapping_id": "word-002"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "92",
+          "mapping_id": "vf-066"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:66b870469b1d09b17ec1",
+      "relation": "REALISED_AS",
+      "target": "dialect:ತೋರ್ಸಕತ್ತಿನಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "3",
+          "mapping_id": "word-002"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "92",
+          "mapping_id": "vf-066"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:66b870469b1d09b17ec1",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ತೋರಿಸುತ್ತಿದ್ದೇನೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "3",
+          "mapping_id": "word-002"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "92",
+          "mapping_id": "vf-066"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:66b870469b1d09b17ec1",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "3",
+          "mapping_id": "word-002"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "92",
+          "mapping_id": "vf-066"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:66b870469b1d09b17ec1",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:present",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "3",
+          "mapping_id": "word-002"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "92",
+          "mapping_id": "vf-066"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:66b870469b1d09b17ec1",
+      "relation": "HAS_FEATURE",
+      "target": "feature:aspect:progressive",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "3",
+          "mapping_id": "word-002"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "92",
+          "mapping_id": "vf-066"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:b879556de2619da7556c",
+      "relation": "HAS_FORM",
+      "target": "mform:1cca77371a586b90c583",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "6",
+          "mapping_id": "word-005"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:1cca77371a586b90c583",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಮಾಡಕತ್ತಿನಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "6",
+          "mapping_id": "word-005"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:1cca77371a586b90c583",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಮಾಡುತ್ತಿದ್ದೇನೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "6",
+          "mapping_id": "word-005"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:1cca77371a586b90c583",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "6",
+          "mapping_id": "word-005"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:1cca77371a586b90c583",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:present",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "6",
+          "mapping_id": "word-005"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:1cca77371a586b90c583",
+      "relation": "HAS_FEATURE",
+      "target": "feature:aspect:progressive",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "6",
+          "mapping_id": "word-005"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:93ade6fd309c637ba1d0",
+      "relation": "HAS_FORM",
+      "target": "mform:fcad7d2fda2691474f61",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "20",
+          "mapping_id": "word-019"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "18",
+          "mapping_id": "vf-111"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:fcad7d2fda2691474f61",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಹಾಕೊಳ್ಳಕತ್ತಿನಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "20",
+          "mapping_id": "word-019"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "18",
+          "mapping_id": "vf-111"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:fcad7d2fda2691474f61",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಹಾಕಿಕೊಳ್ಳುತ್ತಿದ್ದೇನೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "20",
+          "mapping_id": "word-019"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "18",
+          "mapping_id": "vf-111"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:fcad7d2fda2691474f61",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "20",
+          "mapping_id": "word-019"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "18",
+          "mapping_id": "vf-111"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:fcad7d2fda2691474f61",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:present",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "20",
+          "mapping_id": "word-019"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "18",
+          "mapping_id": "vf-111"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:fcad7d2fda2691474f61",
+      "relation": "HAS_FEATURE",
+      "target": "feature:aspect:progressive",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "20",
+          "mapping_id": "word-019"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "18",
+          "mapping_id": "vf-111"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:1367bb10ae0ea0418d2d",
+      "relation": "HAS_FORM",
+      "target": "mform:4deead893e4fcfaddab3",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "25",
+          "mapping_id": "word-024"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:4deead893e4fcfaddab3",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಉದಿರಿಸಕತ್ತಿನಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "25",
+          "mapping_id": "word-024"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:4deead893e4fcfaddab3",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಉದುರಿಸುತ್ತಿದ್ದೇನೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "25",
+          "mapping_id": "word-024"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:4deead893e4fcfaddab3",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "25",
+          "mapping_id": "word-024"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:4deead893e4fcfaddab3",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:present",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "25",
+          "mapping_id": "word-024"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:4deead893e4fcfaddab3",
+      "relation": "HAS_FEATURE",
+      "target": "feature:aspect:progressive",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "25",
+          "mapping_id": "word-024"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:ea5cde547a53fa1462d1",
+      "relation": "HAS_FORM",
+      "target": "mform:c17932b74db354c7795a",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "34",
+          "mapping_id": "word-033"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "99",
+          "mapping_id": "vf-034"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:c17932b74db354c7795a",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಕನ್ಸಕತ್ತಾವ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "34",
+          "mapping_id": "word-033"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "99",
+          "mapping_id": "vf-034"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:c17932b74db354c7795a",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಕಾಣಿಸುತ್ತದೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "34",
+          "mapping_id": "word-033"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "99",
+          "mapping_id": "vf-034"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:c17932b74db354c7795a",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "34",
+          "mapping_id": "word-033"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "99",
+          "mapping_id": "vf-034"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:c17932b74db354c7795a",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:present",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "34",
+          "mapping_id": "word-033"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "99",
+          "mapping_id": "vf-034"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:eb3b4b6b2018f01116fd",
+      "relation": "HAS_FORM",
+      "target": "mform:cf6d60fb490812751459",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "36",
+          "mapping_id": "word-035"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:cf6d60fb490812751459",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಇಷ್ಟಾಗಕತ್ತೈತಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "36",
+          "mapping_id": "word-035"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:cf6d60fb490812751459",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಇಷ್ಟಾಗುತ್ತಿದೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "36",
+          "mapping_id": "word-035"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:cf6d60fb490812751459",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "36",
+          "mapping_id": "word-035"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:cf6d60fb490812751459",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:present",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "36",
+          "mapping_id": "word-035"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:cf6d60fb490812751459",
+      "relation": "HAS_FEATURE",
+      "target": "feature:aspect:progressive",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "36",
+          "mapping_id": "word-035"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:bb7fe73d501803a69eaf",
+      "relation": "HAS_FORM",
+      "target": "mform:52f978343f7631f1acdc",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "40",
+          "mapping_id": "word-038"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:52f978343f7631f1acdc",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಹೊಂಟಿದ್ವಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "40",
+          "mapping_id": "word-038"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:52f978343f7631f1acdc",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಹೊರಟಿದ್ದ್ವಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "40",
+          "mapping_id": "word-038"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:52f978343f7631f1acdc",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "40",
+          "mapping_id": "word-038"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:52f978343f7631f1acdc",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:past",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "40",
+          "mapping_id": "word-038"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:b879556de2619da7556c",
+      "relation": "HAS_FORM",
+      "target": "mform:326d79dcdf9770b2613a",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "50",
+          "mapping_id": "word-048"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "51",
+          "mapping_id": "vf-096"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:326d79dcdf9770b2613a",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಮಾಡಾಕತ್ತೀನಿರಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "50",
+          "mapping_id": "word-048"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "51",
+          "mapping_id": "vf-096"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:326d79dcdf9770b2613a",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಮಾಡುತ್ತೇನೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "50",
+          "mapping_id": "word-048"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "51",
+          "mapping_id": "vf-096"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:326d79dcdf9770b2613a",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "50",
+          "mapping_id": "word-048"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "51",
+          "mapping_id": "vf-096"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:326d79dcdf9770b2613a",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:future",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "50",
+          "mapping_id": "word-048"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "51",
+          "mapping_id": "vf-096"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:b879556de2619da7556c",
+      "relation": "HAS_FORM",
+      "target": "mform:a0cacfbeb0618c580b10",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "145",
+          "mapping_id": "word-141"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:a0cacfbeb0618c580b10",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಮಾಡ್ತೀನಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "145",
+          "mapping_id": "word-141"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:a0cacfbeb0618c580b10",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಮಾಡುತ್ತೇನೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "145",
+          "mapping_id": "word-141"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:a0cacfbeb0618c580b10",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "145",
+          "mapping_id": "word-141"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:a0cacfbeb0618c580b10",
+      "relation": "HAS_FEATURE",
+      "target": "feature:person:first",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "145",
+          "mapping_id": "word-141"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:a0cacfbeb0618c580b10",
+      "relation": "HAS_FEATURE",
+      "target": "feature:number:singular",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "145",
+          "mapping_id": "word-141"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:a0cacfbeb0618c580b10",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:future",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "145",
+          "mapping_id": "word-141"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:be0fee8c8cde62b283d3",
+      "relation": "HAS_FORM",
+      "target": "mform:382224236e076656b646",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "67",
+          "mapping_id": "word-065"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "67",
+          "mapping_id": "vf-109"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:382224236e076656b646",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಹಚ್ಚಿವಿರಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "67",
+          "mapping_id": "word-065"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "67",
+          "mapping_id": "vf-109"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:382224236e076656b646",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಹಚ್ಚಿದ್ದೇವೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "67",
+          "mapping_id": "word-065"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "67",
+          "mapping_id": "vf-109"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:382224236e076656b646",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "67",
+          "mapping_id": "word-065"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "67",
+          "mapping_id": "vf-109"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:382224236e076656b646",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:past",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "67",
+          "mapping_id": "word-065"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "67",
+          "mapping_id": "vf-109"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:4aea08ab6b2f2b6c3f41",
+      "relation": "HAS_FORM",
+      "target": "mform:73f36526327b7368a8dd",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "71",
+          "mapping_id": "word-069"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:73f36526327b7368a8dd",
+      "relation": "REALISED_AS",
+      "target": "dialect:ತೊಳ್ಕೊಳ್ಳಾಕತ್ತೀನಿರಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "71",
+          "mapping_id": "word-069"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:73f36526327b7368a8dd",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ತೊಳೆದುಕೊಳ್ಳುತ್ತೇನೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "71",
+          "mapping_id": "word-069"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:73f36526327b7368a8dd",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "71",
+          "mapping_id": "word-069"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:73f36526327b7368a8dd",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:future",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "71",
+          "mapping_id": "word-069"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:9fdd41d1971dd6e510bd",
+      "relation": "HAS_FORM",
+      "target": "mform:a486034417df2ab554c6",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "80",
+          "mapping_id": "word-078"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:a486034417df2ab554c6",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಹಾಕ್ತೀನ್ರಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "80",
+          "mapping_id": "word-078"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:a486034417df2ab554c6",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಹಾಕುತ್ತೇನೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "80",
+          "mapping_id": "word-078"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:a486034417df2ab554c6",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "80",
+          "mapping_id": "word-078"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:a486034417df2ab554c6",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:future",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "80",
+          "mapping_id": "word-078"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:4e82059beb05b6aa0915",
+      "relation": "HAS_FORM",
+      "target": "mform:722ad4d2910991056b54",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "83",
+          "mapping_id": "word-081"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:722ad4d2910991056b54",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಹೇಳ್ಯಾರಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "83",
+          "mapping_id": "word-081"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:722ad4d2910991056b54",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಹೇಳಿದ್ದಾರೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "83",
+          "mapping_id": "word-081"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:722ad4d2910991056b54",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "83",
+          "mapping_id": "word-081"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:722ad4d2910991056b54",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:past",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "83",
+          "mapping_id": "word-081"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:89483b418421b70cff64",
+      "relation": "HAS_FORM",
+      "target": "mform:6153ddb0fe0aa16f4237",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "86",
+          "mapping_id": "word-084"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "9",
+          "mapping_id": "vf-077"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:6153ddb0fe0aa16f4237",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಬರ್ತೈತಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "86",
+          "mapping_id": "word-084"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "9",
+          "mapping_id": "vf-077"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:6153ddb0fe0aa16f4237",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಬರುತ್ತದೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "86",
+          "mapping_id": "word-084"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "9",
+          "mapping_id": "vf-077"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:6153ddb0fe0aa16f4237",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "86",
+          "mapping_id": "word-084"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "9",
+          "mapping_id": "vf-077"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:6153ddb0fe0aa16f4237",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:present",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "86",
+          "mapping_id": "word-084"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "9",
+          "mapping_id": "vf-077"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:2a878a5310679b6930a4",
+      "relation": "HAS_FORM",
+      "target": "mform:6a45b4961905909455b4",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "93",
+          "mapping_id": "word-091"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:6a45b4961905909455b4",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಕಾಯ್ತಂದ್ರ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "93",
+          "mapping_id": "word-091"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:6a45b4961905909455b4",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಕಾಯಿಸಿದರೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "93",
+          "mapping_id": "word-091"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:6a45b4961905909455b4",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "93",
+          "mapping_id": "word-091"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:6a45b4961905909455b4",
+      "relation": "HAS_FEATURE",
+      "target": "feature:mood:conditional",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "93",
+          "mapping_id": "word-091"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:c21603ee3126dcf4157e",
+      "relation": "HAS_FORM",
+      "target": "mform:4f1254618dc8fd66d531",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "143",
+          "mapping_id": "word-139"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:4f1254618dc8fd66d531",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಹೋಗ್ತೀನಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "143",
+          "mapping_id": "word-139"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:4f1254618dc8fd66d531",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಹೋಗುತ್ತೇನೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "143",
+          "mapping_id": "word-139"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:4f1254618dc8fd66d531",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "143",
+          "mapping_id": "word-139"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:4f1254618dc8fd66d531",
+      "relation": "HAS_FEATURE",
+      "target": "feature:person:first",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "143",
+          "mapping_id": "word-139"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:4f1254618dc8fd66d531",
+      "relation": "HAS_FEATURE",
+      "target": "feature:number:singular",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "143",
+          "mapping_id": "word-139"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:4f1254618dc8fd66d531",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:future",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "143",
+          "mapping_id": "word-139"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:89483b418421b70cff64",
+      "relation": "HAS_FORM",
+      "target": "mform:8622511df7abacb63ad5",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "144",
+          "mapping_id": "word-140"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "59",
+          "mapping_id": "vf-076"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:8622511df7abacb63ad5",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಬರ್ತೀನಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "144",
+          "mapping_id": "word-140"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "59",
+          "mapping_id": "vf-076"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:8622511df7abacb63ad5",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಬರುತ್ತೇನೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "144",
+          "mapping_id": "word-140"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "59",
+          "mapping_id": "vf-076"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:8622511df7abacb63ad5",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "144",
+          "mapping_id": "word-140"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "59",
+          "mapping_id": "vf-076"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:8622511df7abacb63ad5",
+      "relation": "HAS_FEATURE",
+      "target": "feature:person:first",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "144",
+          "mapping_id": "word-140"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "59",
+          "mapping_id": "vf-076"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:8622511df7abacb63ad5",
+      "relation": "HAS_FEATURE",
+      "target": "feature:number:singular",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "144",
+          "mapping_id": "word-140"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "59",
+          "mapping_id": "vf-076"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:8622511df7abacb63ad5",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:future",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "144",
+          "mapping_id": "word-140"
+        },
+        {
+          "source": "sentence_pair",
+          "source_id": "59",
+          "mapping_id": "vf-076"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:4e82059beb05b6aa0915",
+      "relation": "HAS_FORM",
+      "target": "mform:8a7c40064a9f663f5783",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "146",
+          "mapping_id": "word-142"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:8a7c40064a9f663f5783",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಹೇಳ್ತೀನಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "146",
+          "mapping_id": "word-142"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:8a7c40064a9f663f5783",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಹೇಳುತ್ತೇನೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "146",
+          "mapping_id": "word-142"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:8a7c40064a9f663f5783",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "146",
+          "mapping_id": "word-142"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:8a7c40064a9f663f5783",
+      "relation": "HAS_FEATURE",
+      "target": "feature:person:first",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "146",
+          "mapping_id": "word-142"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:8a7c40064a9f663f5783",
+      "relation": "HAS_FEATURE",
+      "target": "feature:number:singular",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "146",
+          "mapping_id": "word-142"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:8a7c40064a9f663f5783",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:future",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "146",
+          "mapping_id": "word-142"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:892e99e6bdbe5035e93a",
+      "relation": "HAS_FORM",
+      "target": "mform:eebf4e3674f0154051a6",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "147",
+          "mapping_id": "word-143"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:eebf4e3674f0154051a6",
+      "relation": "REALISED_AS",
+      "target": "dialect:ನೋಡ್ತೀನಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "147",
+          "mapping_id": "word-143"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:eebf4e3674f0154051a6",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ನೋಡುತ್ತೇನೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "147",
+          "mapping_id": "word-143"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:eebf4e3674f0154051a6",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "147",
+          "mapping_id": "word-143"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:eebf4e3674f0154051a6",
+      "relation": "HAS_FEATURE",
+      "target": "feature:person:first",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "147",
+          "mapping_id": "word-143"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:eebf4e3674f0154051a6",
+      "relation": "HAS_FEATURE",
+      "target": "feature:number:singular",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "147",
+          "mapping_id": "word-143"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:eebf4e3674f0154051a6",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:future",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "147",
+          "mapping_id": "word-143"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:f561307e15cde635b125",
+      "relation": "HAS_FORM",
+      "target": "mform:8bbb60fa30762c50e4bd",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "148",
+          "mapping_id": "word-144"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:8bbb60fa30762c50e4bd",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಕೇಳ್ತೀನಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "148",
+          "mapping_id": "word-144"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:8bbb60fa30762c50e4bd",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಕೇಳುತ್ತೇನೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "148",
+          "mapping_id": "word-144"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:8bbb60fa30762c50e4bd",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "148",
+          "mapping_id": "word-144"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:8bbb60fa30762c50e4bd",
+      "relation": "HAS_FEATURE",
+      "target": "feature:person:first",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "148",
+          "mapping_id": "word-144"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:8bbb60fa30762c50e4bd",
+      "relation": "HAS_FEATURE",
+      "target": "feature:number:singular",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "148",
+          "mapping_id": "word-144"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:8bbb60fa30762c50e4bd",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:future",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "148",
+          "mapping_id": "word-144"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:ee6848e6f6dfe75f1b97",
+      "relation": "HAS_FORM",
+      "target": "mform:6a710c5116d6435a08ea",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "149",
+          "mapping_id": "word-145"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:6a710c5116d6435a08ea",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಕೊಡ್ತೀನಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "149",
+          "mapping_id": "word-145"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:6a710c5116d6435a08ea",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಕೊಡುತ್ತೇನೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "149",
+          "mapping_id": "word-145"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:6a710c5116d6435a08ea",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "149",
+          "mapping_id": "word-145"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:6a710c5116d6435a08ea",
+      "relation": "HAS_FEATURE",
+      "target": "feature:person:first",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "149",
+          "mapping_id": "word-145"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:6a710c5116d6435a08ea",
+      "relation": "HAS_FEATURE",
+      "target": "feature:number:singular",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "149",
+          "mapping_id": "word-145"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:6a710c5116d6435a08ea",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:future",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "149",
+          "mapping_id": "word-145"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:7550964a520aff1d2e29",
+      "relation": "HAS_FORM",
+      "target": "mform:2becb89feec33aa40c91",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "150",
+          "mapping_id": "word-146"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:2becb89feec33aa40c91",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಇಡ್ತೀನಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "150",
+          "mapping_id": "word-146"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:2becb89feec33aa40c91",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಇಡುತ್ತೇನೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "150",
+          "mapping_id": "word-146"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:2becb89feec33aa40c91",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "150",
+          "mapping_id": "word-146"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:2becb89feec33aa40c91",
+      "relation": "HAS_FEATURE",
+      "target": "feature:person:first",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "150",
+          "mapping_id": "word-146"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:2becb89feec33aa40c91",
+      "relation": "HAS_FEATURE",
+      "target": "feature:number:singular",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "150",
+          "mapping_id": "word-146"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:2becb89feec33aa40c91",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:future",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "150",
+          "mapping_id": "word-146"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:9a0203232ed677035f89",
+      "relation": "HAS_FORM",
+      "target": "mform:3dc17226f1573617d6d5",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "151",
+          "mapping_id": "word-147"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:3dc17226f1573617d6d5",
+      "relation": "REALISED_AS",
+      "target": "dialect:ತಿಂತೀನಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "151",
+          "mapping_id": "word-147"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:3dc17226f1573617d6d5",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ತಿನ್ನುತ್ತೇನೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "151",
+          "mapping_id": "word-147"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:3dc17226f1573617d6d5",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "151",
+          "mapping_id": "word-147"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:3dc17226f1573617d6d5",
+      "relation": "HAS_FEATURE",
+      "target": "feature:person:first",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "151",
+          "mapping_id": "word-147"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:3dc17226f1573617d6d5",
+      "relation": "HAS_FEATURE",
+      "target": "feature:number:singular",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "151",
+          "mapping_id": "word-147"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:3dc17226f1573617d6d5",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:future",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "151",
+          "mapping_id": "word-147"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "lex:28667cfb417db7f7ee3a",
+      "relation": "HAS_FORM",
+      "target": "mform:7d4c1b0887634c5da625",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "152",
+          "mapping_id": "word-148"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:7d4c1b0887634c5da625",
+      "relation": "REALISED_AS",
+      "target": "dialect:ಕುಡಿತೀನಿ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "152",
+          "mapping_id": "word-148"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:7d4c1b0887634c5da625",
+      "relation": "NORMALIZES_TO",
+      "target": "standard:ಕುಡಿಯುತ್ತೇನೆ",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "152",
+          "mapping_id": "word-148"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:7d4c1b0887634c5da625",
+      "relation": "HAS_FEATURE",
+      "target": "feature:part_of_speech:verb",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "152",
+          "mapping_id": "word-148"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:7d4c1b0887634c5da625",
+      "relation": "HAS_FEATURE",
+      "target": "feature:person:first",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "152",
+          "mapping_id": "word-148"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:7d4c1b0887634c5da625",
+      "relation": "HAS_FEATURE",
+      "target": "feature:number:singular",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "152",
+          "mapping_id": "word-148"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "mform:7d4c1b0887634c5da625",
+      "relation": "HAS_FEATURE",
+      "target": "feature:tense:future",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "152",
+          "mapping_id": "word-148"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಹೋಗ್ತೀನಿ",
+      "relation": "INSTANCE_OF_PATTERN",
+      "target": "pattern:NK_VERB_FUTURE_1SG_TINI",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "143",
+          "mapping_id": "word-139"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಬರ್ತೀನಿ",
+      "relation": "INSTANCE_OF_PATTERN",
+      "target": "pattern:NK_VERB_FUTURE_1SG_TINI",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "144",
+          "mapping_id": "word-140"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಮಾಡ್ತೀನಿ",
+      "relation": "INSTANCE_OF_PATTERN",
+      "target": "pattern:NK_VERB_FUTURE_1SG_TINI",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "145",
+          "mapping_id": "word-141"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಹೇಳ್ತೀನಿ",
+      "relation": "INSTANCE_OF_PATTERN",
+      "target": "pattern:NK_VERB_FUTURE_1SG_TINI",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "146",
+          "mapping_id": "word-142"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ನೋಡ್ತೀನಿ",
+      "relation": "INSTANCE_OF_PATTERN",
+      "target": "pattern:NK_VERB_FUTURE_1SG_TINI",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "147",
+          "mapping_id": "word-143"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಕೇಳ್ತೀನಿ",
+      "relation": "INSTANCE_OF_PATTERN",
+      "target": "pattern:NK_VERB_FUTURE_1SG_TINI",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "148",
+          "mapping_id": "word-144"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಕೊಡ್ತೀನಿ",
+      "relation": "INSTANCE_OF_PATTERN",
+      "target": "pattern:NK_VERB_FUTURE_1SG_TINI",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "149",
+          "mapping_id": "word-145"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಇಡ್ತೀನಿ",
+      "relation": "INSTANCE_OF_PATTERN",
+      "target": "pattern:NK_VERB_FUTURE_1SG_TINI",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "150",
+          "mapping_id": "word-146"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ತಿಂತೀನಿ",
+      "relation": "INSTANCE_OF_PATTERN",
+      "target": "pattern:NK_VERB_FUTURE_1SG_TINI",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "151",
+          "mapping_id": "word-147"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    },
+    {
+      "source": "dialect:ಕುಡಿತೀನಿ",
+      "relation": "INSTANCE_OF_PATTERN",
+      "target": "pattern:NK_VERB_FUTURE_1SG_TINI",
+      "evidence": [
+        {
+          "source": "word_mapping",
+          "source_id": "152",
+          "mapping_id": "word-148"
+        }
+      ],
+      "validation_status": "validated_by_speaker"
+    }
+  ]
+}
